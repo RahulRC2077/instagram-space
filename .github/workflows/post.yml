@@ -36,7 +36,7 @@ jobs:
           IG_APP_SECRET: ${{ secrets.IG_APP_SECRET }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          MEDIA_HOST: catbox
+          MEDIA_HOST: cloud
           FIRST_COMMENT: 'on'
           STORY_RESHARE: 'on'
         run: node src/ci-post.js
