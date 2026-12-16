@@ -1,0 +1,25 @@
+{
+  "id": "d27-status-prompt",
+  "order": 16,
+  "day": "Sat",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "what's one process you finally killed this month? 👇\n\n// end of file",
+  "hashtags": [
+    "codinghumor",
+    "heartbreak",
+    "devlife",
+    "relatable",
+    "programmerlife",
+    "sadaesthetic",
+    "sysadmin",
+    "developer",
+    "feelings",
+    "selfcare"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

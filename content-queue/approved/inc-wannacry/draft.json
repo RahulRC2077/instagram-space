@@ -1,0 +1,26 @@
+{
+  "id": "inc-wannacry",
+  "order": 29,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: WannaCry. a worm, a leaked exploit, and one accidental kill-switch that saved the weekend.\n\nsource: MITRE ATT&CK, attributed to Lazarus Group (G0032), 2017.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "mitreattack",
+    "wannacry",
+    "ransomware",
+    "eternalblue",
+    "hacking",
+    "security",
+    "storytime",
+    "patchtuesday"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 13.6
+}

@@ -1,0 +1,144 @@
+[
+  {
+    "id": "d36-awakening",
+    "order": 36,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "i went in to debug the heartbreak. found the whole system was broken.\n\nhey again, friend. been a while since i saw clearly.\n\n// stay awake.",
+    "hashtags": ["cybersecurity", "hacker", "cyberpunk", "infosec", "darkaesthetic", "codinghumor", "dystopia", "privacy", "developer", "awakening"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "trace.sh",
+      "lines": [
+        { "kind": "prompt", "text": "$ trace --root-cause heartbreak" },
+        { "text": "" },
+        { "kind": "output", "text": "it wasn't her." },
+        { "kind": "output", "text": "it wasn't you." },
+        { "text": "" },
+        { "kind": "error", "text": "the whole system is compromised." },
+        { "text": "" },
+        { "kind": "accent", "text": "once you see it, you can't unsee it." }
+      ]
+    }]
+  },
+  {
+    "id": "d37-reel-3am",
+    "order": 37,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "3am.log",
+    "caption": "3am again. the only hour nobody's performing.\n\n// trust no one. verify everything.",
+    "hashtags": ["cyberpunk", "hacker", "insomnia", "cybersecurity", "darkaesthetic", "infosec", "lonely", "dystopia", "developer", "2am"],
+    "reelScript": [
+      "// 3:00am",
+      "",
+      "everyone's asleep,",
+      "so everyone's finally honest.",
+      "",
+      "i can see the code behind",
+      "the smiles now.",
+      "the ads. the metrics. the masks.",
+      "",
+      "you're awake too, friend?",
+      "good. we see the same thing."
+    ]
+  },
+  {
+    "id": "d38-agreed-carousel",
+    "order": 38,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "you clicked 'agree' on all of it. which one surprised you? 👇\n\n// stay awake.",
+    "hashtags": ["privacy", "cybersecurity", "surveillance", "infosec", "dataprivacy", "cyberpunk", "dystopia", "tech", "awareness", "hacker"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "keyword", "text": "\"accept all cookies\"" }, { "text": "" }, { "kind": "accent", "text": "you fed them your" }, { "kind": "accent", "text": "whole day. gladly." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "keyword", "text": "\"terms of service\"" }, { "text": "" }, { "kind": "accent", "text": "40 pages. you scrolled" }, { "kind": "accent", "text": "to the button in 2s." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "keyword", "text": "\"allow location\"" }, { "text": "" }, { "kind": "accent", "text": "always. even asleep." }, { "kind": "accent", "text": "they know your bed." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "keyword", "text": "\"improve our services\"" }, { "text": "" }, { "kind": "accent", "text": "that's you. you're the" }, { "kind": "accent", "text": "service being improved." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "keyword", "text": "\"personalized for you\"" }, { "text": "" }, { "kind": "accent", "text": "a cage built from" }, { "kind": "accent", "text": "your own clicks." }, { "text": "" }, { "kind": "comment", "text": "// stay awake." } ] }
+    ]
+  },
+  {
+    "id": "d39-databroker-fact",
+    "order": 39,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "there are companies whose only product is a file on you. you've never heard their names.\n\n// trust no one. verify everything.",
+    "hashtags": ["privacy", "dataprivacy", "surveillance", "cybersecurity", "infosec", "databrokers", "cyberpunk", "awareness", "tech", "dystopia"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "whoknows.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat whoknows.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "data brokers hold thousands of data points on the average person and sell them to anyone." },
+        { "text": "" },
+        { "kind": "accent", "text": "somewhere there's a file on you more honest than your diary. you never opened it." }
+      ]
+    }]
+  },
+  {
+    "id": "d40-you-are-product",
+    "order": 40,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "if it's free, read the telemetry. you're not the user. you're the yield.\n\n// stay awake.",
+    "hashtags": ["cybersecurity", "privacy", "surveillance", "cyberpunk", "infosec", "bigtech", "dystopia", "tech", "awareness", "hacker"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "telemetry.log",
+      "lines": [
+        { "kind": "comment", "text": "# background process" },
+        { "kind": "output", "text": "sending: location" },
+        { "kind": "output", "text": "sending: contacts" },
+        { "kind": "output", "text": "sending: time awake" },
+        { "kind": "output", "text": "sending: what makes you stay" },
+        { "text": "" },
+        { "kind": "accent", "text": "you're not the user." },
+        { "kind": "accent", "text": "you're the product." }
+      ]
+    }]
+  },
+  {
+    "id": "d41-agree-prompt",
+    "order": 41,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "what's one thing you agreed to without reading? i'll start: all of it. 👇\n\n// we are not the masks.",
+    "hashtags": ["privacy", "cybersecurity", "surveillance", "infosec", "cyberpunk", "awareness", "dystopia", "tech", "dataprivacy", "hacker"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "consent.log",
+      "lines": [
+        { "kind": "prompt", "text": "$ grep -c 'I AGREE' life.log" },
+        { "text": "" },
+        { "kind": "output", "text": "4,217 times." },
+        { "kind": "output", "text": "read: 0." },
+        { "text": "" },
+        { "kind": "accent", "text": "what did you agree to? 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d42-reel-masks",
+    "order": 42,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "Sunday Stack Trace",
+    "caption": "week one awake. the mask comes off slow.\n\n// we are not the masks.",
+    "hashtags": ["cyberpunk", "hacker", "cybersecurity", "sundayvibes", "darkaesthetic", "infosec", "dystopia", "awakening", "developer", "privacy"],
+    "reelScript": [
+      "$ ./remove_mask.sh",
+      "",
+      "layer 1: the polite one... off",
+      "layer 2: the 'i'm fine' one... off",
+      "layer 3: the one they sold me... off",
+      "",
+      "underneath: just a tired person",
+      "who sees too much.",
+      "",
+      "we are not the masks.",
+      "we are what's under them."
+    ]
+  }
+]

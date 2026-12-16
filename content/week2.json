@@ -1,0 +1,141 @@
+[
+  {
+    "id": "d8-merge-conflict",
+    "order": 8,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "two people editing the same feelings on different branches.\n\nno clean merge.\n\n// end of file",
+    "hashtags": ["git", "codinghumor", "heartbreak", "devlife", "programmerlife", "sadaesthetic", "relatable", "developer", "coding", "feelings"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "git",
+      "lines": [
+        { "kind": "error", "text": "CONFLICT (content):" },
+        { "kind": "error", "text": "Merge conflict in us.md" },
+        { "text": "" },
+        { "kind": "comment", "text": "<<<<<<< me" },
+        { "kind": "output", "text": "i thought we were fine" },
+        { "kind": "comment", "text": "=======" },
+        { "kind": "output", "text": "she'd already moved on" },
+        { "kind": "comment", "text": ">>>>>>> her" },
+        { "text": "" },
+        { "kind": "accent", "text": "no clean merge." }
+      ]
+    }]
+  },
+  {
+    "id": "d9-reel-gitlog",
+    "order": 9,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "git log --us",
+    "caption": "git log remembers everything. so do i.\n\n// end of file",
+    "hashtags": ["git", "codinghumor", "heartbreak", "programmer", "devlife", "sadhours", "relatable", "coding", "softwaredeveloper", "feelings"],
+    "reelScript": [
+      "$ git log --oneline us",
+      "",
+      "a1f3c9 first hello",
+      "7d2e01 our first inside joke",
+      "c88b44 'we should slow down'",
+      "e90f12 last seen typing...",
+      "000000 force push. history gone.",
+      "",
+      "git remembers everything.",
+      "so do i."
+    ]
+  },
+  {
+    "id": "d10-grief-carousel",
+    "order": 10,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "the 5 stages, version controlled.\n\nstuck on revert. // end of file",
+    "hashtags": ["git", "codinghumor", "heartbreak", "developer", "programmerlife", "sadaesthetic", "relatable", "coding", "devhumor", "mentalhealth"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "prompt", "text": "$ git init" }, { "text": "" }, { "kind": "accent", "text": "denial." }, { "kind": "output", "text": "starting fresh. she'll be back." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "prompt", "text": "$ git add rage" }, { "text": "" }, { "kind": "accent", "text": "anger." }, { "kind": "output", "text": "staging everything she did." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "prompt", "text": "$ git commit -m 'please'" }, { "text": "" }, { "kind": "accent", "text": "bargaining." }, { "kind": "output", "text": "one more fix and we work." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "prompt", "text": "$ git revert us" }, { "text": "" }, { "kind": "accent", "text": "depression." }, { "kind": "error", "text": "nothing to revert to." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "prompt", "text": "$ git checkout -b me" }, { "text": "" }, { "kind": "accent", "text": "acceptance." }, { "kind": "output", "text": "new branch. finally." }, { "text": "" }, { "kind": "comment", "text": "// end of file" } ] }
+    ]
+  },
+  {
+    "id": "d11-ada-fact",
+    "order": 11,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "the first programmer wrote code for a machine that was never built.\n\nrelatable. // end of file",
+    "hashtags": ["til", "techfacts", "codinghumor", "programmerlife", "heartbreak", "nerd", "developer", "history", "relatable", "women in tech"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "fact.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat fact.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "Ada Lovelace wrote the first algorithm in 1843 for a computer that was never even built." },
+        { "text": "" },
+        { "kind": "accent", "text": "writing love into something that never ran. i know the feeling." }
+      ]
+    }]
+  },
+  {
+    "id": "d12-zero-trust",
+    "order": 12,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "zero trust. should've deployed it sooner.\n\n// end of file",
+    "hashtags": ["cybersecurity", "infosec", "codinghumor", "heartbreak", "devlife", "sysadmin", "relatable", "programmer", "sadaesthetic", "security"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "security.conf",
+      "lines": [
+        { "kind": "comment", "text": "# zero trust model" },
+        { "kind": "keyword", "text": "verify = always" },
+        { "kind": "keyword", "text": "trust = never" },
+        { "text": "" },
+        { "kind": "output", "text": "i gave her root access on day one." },
+        { "text": "" },
+        { "kind": "accent", "text": "should've deployed this sooner." }
+      ]
+    }]
+  },
+  {
+    "id": "d13-uptime-prompt",
+    "order": 13,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "what's your longest uptime without thinking about them? 👇\n\n// end of file",
+    "hashtags": ["codinghumor", "heartbreak", "devlife", "relatable", "programmerlife", "sadaesthetic", "sysadmin", "developer", "feelings", "coding"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "uptime",
+      "lines": [
+        { "kind": "prompt", "text": "$ uptime" },
+        { "text": "" },
+        { "kind": "output", "text": "up 3 days, 0 crashes," },
+        { "kind": "output", "text": "1 intrusive thought at 2am." },
+        { "text": "" },
+        { "kind": "accent", "text": "what's your record? 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d14-reel-stacktrace2",
+    "order": 14,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "Sunday Stack Trace",
+    "caption": "week 2. this one traces back to line 0.\n\ndrop your line number. 🖤",
+    "hashtags": ["python", "codinghumor", "heartbreak", "developer", "sundayvibes", "sadaesthetic", "programmerlife", "relatable", "coding", "mentalhealth"],
+    "reelScript": [
+      "Traceback (most recent call last):",
+      "  File \"me.py\", line 0, in __init__",
+      "",
+      "AttributeError: 'self' has no",
+      "attribute 'closure'",
+      "",
+      "still can't instantiate peace.",
+      "this week: line 0."
+    ]
+  }
+]

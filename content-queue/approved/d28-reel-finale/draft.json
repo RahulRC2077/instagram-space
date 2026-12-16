@@ -1,0 +1,26 @@
+{
+  "id": "d28-reel-finale",
+  "order": 17,
+  "day": "Sun",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "month 1, shipped. v1.0.0 — now with 40% less 2am.\n\nstick around for v2. 🖤",
+  "hashtags": [
+    "codinghumor",
+    "heartbreak",
+    "developer",
+    "sundayvibes",
+    "sadaesthetic",
+    "programmerlife",
+    "relatable",
+    "coding",
+    "mentalhealth",
+    "glowup"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 9.8
+}

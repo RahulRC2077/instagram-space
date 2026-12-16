@@ -1,0 +1,25 @@
+{
+  "id": "d33-incident-response",
+  "order": 88,
+  "day": "Fri",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "ran the breakup like an incident. contain, eradicate, recover. document the lessons.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "incidentresponse",
+    "codinghumor",
+    "heartbreak",
+    "infosec",
+    "devlife",
+    "relatable",
+    "security",
+    "blueteam",
+    "mentalhealth"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

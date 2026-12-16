@@ -1,0 +1,1 @@
+{"script":["// storytime: Equifax, 2017","","a critical Apache Struts bug","(CVE-2017-5638) had a fix","available for two months.","","it never got applied.","","attackers walked in and took","~147 million people's data.","","the exploit was a missed patch.","update the thing. today."],"title":"incident_equifax.log","handle":"git.commit.to.heal"}

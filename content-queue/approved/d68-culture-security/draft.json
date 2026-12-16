@@ -1,0 +1,25 @@
+{
+  "id": "d68-culture-security",
+  "order": 70,
+  "day": "Fri",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "the best firewall is a team that gives a damn. you can't buy that in a license.\n\n// trust no one. verify everything.",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "cyberpunk",
+    "security",
+    "developer",
+    "culture",
+    "awareness",
+    "hacker",
+    "tech",
+    "blueteam"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

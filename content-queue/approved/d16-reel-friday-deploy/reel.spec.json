@@ -1,0 +1,1 @@
+{"script":["$ ./deploy.sh --prod","","WARNING: it's friday 11pm","WARNING: you've been drinking","WARNING: you miss her","","continue anyway? [y/N] y","","sending message...","rollback impossible."],"title":"deploy.sh","handle":"git.commit.to.heal"}

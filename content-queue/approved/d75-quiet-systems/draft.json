@@ -1,0 +1,25 @@
+{
+  "id": "d75-quiet-systems",
+  "order": 80,
+  "day": "Fri",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "nobody posts about the service that just works. the quiet ones carry the load. be one.\n\n// stay awake.",
+  "hashtags": [
+    "developer",
+    "cyberpunk",
+    "cybersecurity",
+    "softwareengineer",
+    "infosec",
+    "craft",
+    "mindset",
+    "hacker",
+    "tech",
+    "coding"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

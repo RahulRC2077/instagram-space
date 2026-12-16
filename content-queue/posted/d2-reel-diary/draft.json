@@ -1,0 +1,31 @@
+{
+  "id": "d2-reel-diary",
+  "order": 2,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 2,
+  "caption": "uptime: 100%. stability: questionable.\n\n// end of file",
+  "hashtags": [
+    "devlife",
+    "codinghumor",
+    "sadhours",
+    "heartbreak",
+    "lofi",
+    "programmer",
+    "relatable",
+    "2am",
+    "coding",
+    "feelings"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "posted",
+  "durationSec": 6.5,
+  "postedAt": "2026-12-16T07:47:14.392Z",
+  "result": {
+    "mediaId": "17970273846220600",
+    "containerId": "18131054878767544"
+  }
+}

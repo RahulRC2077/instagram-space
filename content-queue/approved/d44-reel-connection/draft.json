@@ -1,0 +1,26 @@
+{
+  "id": "d44-reel-connection",
+  "order": 35,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "47 notifications. 0 connections. the loneliest number is unread.\n\n// trust no one. verify everything.",
+  "hashtags": [
+    "cyberpunk",
+    "hacker",
+    "cybersecurity",
+    "lonely",
+    "darkaesthetic",
+    "infosec",
+    "dystopia",
+    "mentalhealth",
+    "developer",
+    "insomnia"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 10.1
+}

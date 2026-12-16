@@ -1,0 +1,25 @@
+{
+  "id": "d5-moth-fact",
+  "order": 1,
+  "day": "Fri",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "history's first bug was a moth. mine has her name.\n\n// end of file",
+  "hashtags": [
+    "til",
+    "techfacts",
+    "cybersecurity",
+    "codinghumor",
+    "heartbreak",
+    "programmerlife",
+    "nerd",
+    "developer",
+    "history",
+    "relatable"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

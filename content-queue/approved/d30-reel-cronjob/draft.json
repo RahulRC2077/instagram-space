@@ -1,0 +1,26 @@
+{
+  "id": "d30-reel-cronjob",
+  "order": 83,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "she's a cron job i never disabled. runs at 2am. every night.\n\n// end of file",
+  "hashtags": [
+    "linux",
+    "codinghumor",
+    "heartbreak",
+    "devlife",
+    "sysadmin",
+    "sadhours",
+    "relatable",
+    "programmer",
+    "coding",
+    "feelings"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 8.7
+}

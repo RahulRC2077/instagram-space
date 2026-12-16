@@ -1,0 +1,25 @@
+{
+  "id": "d8-merge-conflict",
+  "order": 27,
+  "day": "Mon",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "two people editing the same feelings on different branches.\n\nno clean merge.\n\n// end of file",
+  "hashtags": [
+    "git",
+    "codinghumor",
+    "heartbreak",
+    "devlife",
+    "programmerlife",
+    "sadaesthetic",
+    "relatable",
+    "developer",
+    "coding",
+    "feelings"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

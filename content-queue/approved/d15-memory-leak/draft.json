@@ -1,0 +1,25 @@
+{
+  "id": "d15-memory-leak",
+  "order": 48,
+  "day": "Mon",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "allocated her in my heap. never called free().\n\n// end of file",
+  "hashtags": [
+    "cpp",
+    "codinghumor",
+    "heartbreak",
+    "devlife",
+    "programmerlife",
+    "sadaesthetic",
+    "relatable",
+    "developer",
+    "coding",
+    "feelings"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

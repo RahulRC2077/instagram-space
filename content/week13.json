@@ -1,0 +1,147 @@
+[
+  {
+    "id": "d85-no-exception",
+    "order": 85,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "her name used to throw an exception. now it just returns null, quietly. that's what healing compiles to.\n\n// end of file",
+    "hashtags": ["codinghumor", "heartbreak", "cyberpunk", "developer", "healing", "cybersecurity", "infosec", "mentalhealth", "relatable", "selfcare"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "heart.js",
+      "lines": [
+        { "kind": "prompt", "text": "$ node heart.js" },
+        { "text": "" },
+        { "kind": "comment", "text": "// a year ago:" },
+        { "kind": "error", "text": "UncaughtException: her" },
+        { "text": "" },
+        { "kind": "comment", "text": "// now:" },
+        { "kind": "output", "text": "> null  (handled, quietly)" },
+        { "text": "" },
+        { "kind": "accent", "text": "healing just means it stops crashing." }
+      ]
+    }]
+  },
+  {
+    "id": "d86-reel-greensystems",
+    "order": 86,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "status: ok",
+    "caption": "a quiet night. everything green. i forgot this was possible.\n\n// stay awake. stay okay.",
+    "hashtags": ["cyberpunk", "developer", "cybersecurity", "mentalhealth", "healing", "infosec", "darkaesthetic", "selfcare", "hacker", "peace"],
+    "reelScript": [
+      "$ watch status",
+      "",
+      "heart......... ok",
+      "sleep......... ok",
+      "work.......... ok",
+      "her_thoughts.. idle",
+      "",
+      "no alerts. no 2am pages.",
+      "",
+      "i forgot the dashboard",
+      "could ever be all green.",
+      "it can. it is. tonight."
+    ]
+  },
+  {
+    "id": "d87-config-carousel",
+    "order": 87,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "my current config, after everything. steal any line that serves you. 👇\n\n// stay awake.",
+    "hashtags": ["cyberpunk", "mindset", "cybersecurity", "developer", "selfcare", "infosec", "digitalwellbeing", "mentalhealth", "hacker", "healing"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "keyword", "text": "sleep" }, { "kind": "output", "text": "= on" }, { "text": "" }, { "kind": "accent", "text": "non-negotiable now." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "keyword", "text": "notifications" }, { "kind": "output", "text": "= off" }, { "text": "" }, { "kind": "accent", "text": "they can wait. i couldn't." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "keyword", "text": "people" }, { "kind": "output", "text": "> metrics" }, { "text": "" }, { "kind": "accent", "text": "always. finally." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "keyword", "text": "curiosity" }, { "kind": "output", "text": "= on" }, { "text": "" }, { "kind": "accent", "text": "the one thing i never muted." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "keyword", "text": "trust" }, { "kind": "output", "text": "= earned" }, { "text": "" }, { "kind": "accent", "text": "given slowly. to the real ones." }, { "text": "" }, { "kind": "comment", "text": "// stay awake." } ] }
+    ]
+  },
+  {
+    "id": "d88-firstmsg-fact",
+    "order": 88,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "every system you love started as something small that barely worked. so did you. keep going.\n\n// stay awake.",
+    "hashtags": ["techfacts", "cyberpunk", "developer", "cybersecurity", "infosec", "history", "motivation", "hacker", "tech", "healing"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "v0.1.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat v0.1.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "the first version of nearly everything great was buggy, small, and barely shipped." },
+        { "text": "" },
+        { "kind": "accent", "text": "you're not a failed release. you're an early version. keep iterating." }
+      ]
+    }]
+  },
+  {
+    "id": "d89-healing-newbuild",
+    "order": 89,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "healing was never a rollback to who i was. it's a new build. breaking changes included.\n\n// stay awake.",
+    "hashtags": ["cyberpunk", "healing", "developer", "cybersecurity", "mentalhealth", "infosec", "selfcare", "mindset", "hacker", "growth"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "CHANGELOG.md",
+      "lines": [
+        { "kind": "comment", "text": "## me v2.0.0" },
+        { "text": "" },
+        { "kind": "error", "text": "BREAKING: old self deprecated" },
+        { "kind": "output", "text": "+ boundaries" },
+        { "kind": "output", "text": "+ clarity" },
+        { "kind": "output", "text": "+ peace (beta)" },
+        { "text": "" },
+        { "kind": "accent", "text": "not a rollback. a new build." }
+      ]
+    }]
+  },
+  {
+    "id": "d90-greenstatus-prompt",
+    "order": 90,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "run a status check. what's green for you right now? even one thing counts. 👇\n\n// stay awake.",
+    "hashtags": ["cyberpunk", "mentalhealth", "developer", "cybersecurity", "selfcare", "infosec", "digitalwellbeing", "community", "hacker", "healing"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "healthcheck",
+      "lines": [
+        { "kind": "prompt", "text": "$ ./healthcheck.sh" },
+        { "text": "" },
+        { "kind": "output", "text": "checking you..." },
+        { "kind": "output", "text": "at least one system: green." },
+        { "text": "" },
+        { "kind": "accent", "text": "what's green for you? 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d91-reel-finale2",
+    "order": 91,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "release v3.0.0",
+    "caption": "still awake. finally okay. thanks for reading at the hours nobody else does. see you tomorrow, friend.\n\n// stay awake. stay human.",
+    "hashtags": ["cyberpunk", "hacker", "cybersecurity", "sundayvibes", "darkaesthetic", "healing", "infosec", "mentalhealth", "developer", "humanity"],
+    "reelScript": [
+      "# release notes v3.0.0",
+      "",
+      "+ awake, and finally okay",
+      "+ building honest things",
+      "+ a few real people",
+      "+ sleep, most nights",
+      "",
+      "to you, reading this",
+      "at an hour you shouldn't be:",
+      "",
+      "you're the realest thing here.",
+      "see you tomorrow, friend."
+    ]
+  }
+]

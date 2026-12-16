@@ -1,0 +1,25 @@
+{
+  "id": "d13-uptime-prompt",
+  "order": 6,
+  "day": "Sat",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "what's your longest uptime without thinking about them? 👇\n\n// end of file",
+  "hashtags": [
+    "codinghumor",
+    "heartbreak",
+    "devlife",
+    "relatable",
+    "programmerlife",
+    "sadaesthetic",
+    "sysadmin",
+    "developer",
+    "feelings",
+    "coding"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

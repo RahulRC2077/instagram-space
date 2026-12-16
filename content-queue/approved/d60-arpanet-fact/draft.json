@@ -1,0 +1,25 @@
+{
+  "id": "d60-arpanet-fact",
+  "order": 57,
+  "day": "Thu",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "the first thing ever sent across the internet was the word 'login'. it crashed after 'lo'. we've been trying to connect, and crashing, ever since.\n\n// stay awake.",
+  "hashtags": [
+    "til",
+    "techfacts",
+    "cyberpunk",
+    "cybersecurity",
+    "infosec",
+    "internet",
+    "history",
+    "developer",
+    "connection",
+    "darkaesthetic"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

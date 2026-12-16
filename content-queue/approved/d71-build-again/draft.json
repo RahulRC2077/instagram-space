@@ -1,0 +1,25 @@
+{
+  "id": "d71-build-again",
+  "order": 74,
+  "day": "Mon",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "i'm building again. not for the metrics. for the handful of people it'll actually help.\n\n// stay awake.",
+  "hashtags": [
+    "developer",
+    "coding",
+    "cyberpunk",
+    "buildinpublic",
+    "cybersecurity",
+    "softwareengineer",
+    "infosec",
+    "craft",
+    "hacker",
+    "tech"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

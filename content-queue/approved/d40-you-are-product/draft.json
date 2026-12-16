@@ -1,0 +1,25 @@
+{
+  "id": "d40-you-are-product",
+  "order": 30,
+  "day": "Fri",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "if it's free, read the telemetry. you're not the user. you're the yield.\n\n// stay awake.",
+  "hashtags": [
+    "cybersecurity",
+    "privacy",
+    "surveillance",
+    "cyberpunk",
+    "infosec",
+    "bigtech",
+    "dystopia",
+    "tech",
+    "awareness",
+    "hacker"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

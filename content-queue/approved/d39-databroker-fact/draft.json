@@ -1,0 +1,25 @@
+{
+  "id": "d39-databroker-fact",
+  "order": 28,
+  "day": "Thu",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "there are companies whose only product is a file on you. you've never heard their names.\n\n// trust no one. verify everything.",
+  "hashtags": [
+    "privacy",
+    "dataprivacy",
+    "surveillance",
+    "cybersecurity",
+    "infosec",
+    "databrokers",
+    "cyberpunk",
+    "awareness",
+    "tech",
+    "dystopia"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

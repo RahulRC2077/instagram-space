@@ -1,0 +1,25 @@
+{
+  "id": "d22-legacy-code",
+  "order": 68,
+  "day": "Mon",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "nobody maintains it. everybody's scared to delete it.\n\n// end of file",
+  "hashtags": [
+    "codinghumor",
+    "heartbreak",
+    "devlife",
+    "programmerlife",
+    "sadaesthetic",
+    "relatable",
+    "developer",
+    "coding",
+    "legacycode",
+    "feelings"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

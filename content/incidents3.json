@@ -1,0 +1,74 @@
+[
+  {
+    "id": "inc-target",
+    "order": 71.5,
+    "day": "Sat",
+    "mediaType": "REEL",
+    "reelTitle": "incident_target.log",
+    "caption": "storytime: Target 2013. they didn't break the retailer. they broke the air-conditioning guy.\n\nsource: public reporting; HVAC-vendor credential theft → POS malware, 2013.\n\n// trust no one. verify everything.",
+    "hashtags": ["cybersecurity", "infosec", "supplychain", "retail", "databreach", "hacker", "security", "storytime", "blueteam", "thirdpartyrisk"],
+    "reelScript": [
+      "// storytime: Target, 2013",
+      "",
+      "attackers didn't hit Target first.",
+      "they phished an HVAC vendor",
+      "with network access.",
+      "",
+      "stolen creds → into the network",
+      "→ malware on the checkout lanes.",
+      "",
+      "~40 million cards. one weak",
+      "third party was the whole door.",
+      "",
+      "your vendors are your attack surface."
+    ]
+  },
+  {
+    "id": "inc-mirai",
+    "order": 79.5,
+    "day": "Sat",
+    "mediaType": "REEL",
+    "reelTitle": "incident_mirai.log",
+    "caption": "storytime: Mirai 2016. your baby monitor helped take down half the internet. default passwords did it.\n\nsource: public reporting; IoT botnet DDoS incl. the Dyn outage, 2016.\n\n// stay awake.",
+    "hashtags": ["cybersecurity", "infosec", "iot", "botnet", "ddos", "mirai", "hacker", "security", "storytime", "defaultpassword"],
+    "reelScript": [
+      "// storytime: Mirai, 2016",
+      "",
+      "it didn't hack hard targets.",
+      "it just tried default passwords",
+      "on cameras, routers, DVRs.",
+      "",
+      "millions said yes.",
+      "",
+      "the botnet knocked major sites",
+      "offline for a day via DNS.",
+      "",
+      "your 'admin/admin' device",
+      "is somebody's weapon. change it."
+    ]
+  },
+  {
+    "id": "inc-apt1",
+    "order": 87.5,
+    "day": "Sat",
+    "mediaType": "REEL",
+    "reelTitle": "incident_C0006.log",
+    "caption": "storytime: APT1. the report that put a street address on a state hacking unit.\n\nsource: MITRE ATT&CK — APT1 (G0006); Mandiant's 2013 exposure of a China-linked group.\n\n// trust no one. verify everything.",
+    "hashtags": ["cybersecurity", "infosec", "mitreattack", "apt1", "espionage", "hacker", "security", "storytime", "threatintel", "redteam"],
+    "reelScript": [
+      "// storytime: APT1, exposed 2013",
+      "",
+      "for years a single group quietly",
+      "drained data from 140+ orgs",
+      "across the world.",
+      "",
+      "then researchers traced it back",
+      "to one building, one unit.",
+      "",
+      "the ghosts had an address.",
+      "",
+      "MITRE ATT&CK: APT1 (G0006)",
+      "attribution is a weapon too."
+    ]
+  }
+]

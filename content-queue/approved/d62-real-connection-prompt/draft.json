@@ -1,0 +1,25 @@
+{
+  "id": "d62-real-connection-prompt",
+  "order": 61,
+  "day": "Sat",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "name one real connection that lives entirely offline. go text them. that's the whole assignment. 👇\n\n// we are not the masks.",
+  "hashtags": [
+    "digitalwellbeing",
+    "cyberpunk",
+    "cybersecurity",
+    "mentalhealth",
+    "connection",
+    "infosec",
+    "mindfulness",
+    "humanity",
+    "developer",
+    "awareness"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "d73-smells-carousel",
+  "order": 77,
+  "day": "Wed",
+  "mediaType": "CAROUSEL",
+  "phase": 1,
+  "caption": "code smells that are also life smells. which one's running in prod for you? 👇\n\n// end of file",
+  "hashtags": [
+    "developer",
+    "coding",
+    "codinghumor",
+    "cyberpunk",
+    "softwareengineer",
+    "cleancode",
+    "craft",
+    "infosec",
+    "hacker",
+    "relatable"
+  ],
+  "images": [
+    "slide-1.png",
+    "slide-2.png",
+    "slide-3.png",
+    "slide-4.png",
+    "slide-5.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

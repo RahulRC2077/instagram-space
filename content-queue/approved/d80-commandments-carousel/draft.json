@@ -1,0 +1,29 @@
+{
+  "id": "d80-commandments-carousel",
+  "order": 87,
+  "day": "Wed",
+  "mediaType": "CAROUSEL",
+  "phase": 1,
+  "caption": "the only commandments that ever made sense to me. which one do you live by? 👇\n\n// stay awake.",
+  "hashtags": [
+    "hacker",
+    "cybersecurity",
+    "cyberpunk",
+    "infosec",
+    "hackerethic",
+    "curiosity",
+    "developer",
+    "learning",
+    "tech",
+    "mindset"
+  ],
+  "images": [
+    "slide-1.png",
+    "slide-2.png",
+    "slide-3.png",
+    "slide-4.png",
+    "slide-5.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

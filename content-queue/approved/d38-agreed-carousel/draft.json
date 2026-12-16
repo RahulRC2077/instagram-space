@@ -1,0 +1,29 @@
+{
+  "id": "d38-agreed-carousel",
+  "order": 26,
+  "day": "Wed",
+  "mediaType": "CAROUSEL",
+  "phase": 1,
+  "caption": "you clicked 'agree' on all of it. which one surprised you? 👇\n\n// stay awake.",
+  "hashtags": [
+    "privacy",
+    "cybersecurity",
+    "surveillance",
+    "infosec",
+    "dataprivacy",
+    "cyberpunk",
+    "dystopia",
+    "tech",
+    "awareness",
+    "hacker"
+  ],
+  "images": [
+    "slide-1.png",
+    "slide-2.png",
+    "slide-3.png",
+    "slide-4.png",
+    "slide-5.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

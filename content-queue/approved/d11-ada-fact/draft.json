@@ -1,0 +1,25 @@
+{
+  "id": "d11-ada-fact",
+  "order": 4,
+  "day": "Thu",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "the first programmer wrote code for a machine that was never built.\n\nrelatable. // end of file",
+  "hashtags": [
+    "til",
+    "techfacts",
+    "codinghumor",
+    "programmerlife",
+    "heartbreak",
+    "nerd",
+    "developer",
+    "history",
+    "relatable",
+    "women in tech"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

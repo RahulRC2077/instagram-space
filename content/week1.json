@@ -1,0 +1,226 @@
+[
+  {
+    "id": "d1-launch",
+    "order": 1,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "first commit. no rollback.\n\nthis is where i debug the things i can't say out loud. stick around. 🖤\n\n// end of file",
+    "hashtags": ["devlife", "codinghumor", "programmerlife", "heartbreak", "sadaesthetic", "cybersecurity", "softwaredeveloper", "codepoetry", "coding", "techhumor"],
+    "cards": [
+      {
+        "size": [1080, 1080],
+        "title": "bash",
+        "lines": [
+          { "kind": "prompt", "text": "$ whoami" },
+          { "kind": "output", "text": "> someone who codes fine and copes worse" },
+          { "text": "" },
+          { "kind": "comment", "text": "// first commit. no rollback." },
+          { "text": "" },
+          { "kind": "accent", "text": "stick around. i debug out loud here." },
+          { "text": "" },
+          { "kind": "comment", "text": "// end of file" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d2-reel-diary",
+    "order": 2,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "phase": 2,
+    "caption": "uptime: 100%. stability: questionable.\n\n// end of file",
+    "hashtags": ["devlife", "codinghumor", "sadhours", "heartbreak", "lofi", "programmer", "relatable", "2am", "coding", "feelings"],
+    "reelScript": [
+      "// 2:47am",
+      "she unfollowed me.",
+      "my error logs are cleaner",
+      "than our last conversation.",
+      "exit code 1."
+    ],
+    "cards": [
+      {
+        "size": [1080, 1350],
+        "title": "diary.log",
+        "lines": [
+          { "kind": "comment", "text": "// 2:47am" },
+          { "text": "" },
+          { "kind": "output", "text": "she unfollowed me." },
+          { "text": "" },
+          { "kind": "text", "text": "my error logs are cleaner than our last conversation." },
+          { "text": "" },
+          { "kind": "error", "text": "exit code 1." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d3-undefined",
+    "order": 3,
+    "day": "Wed",
+    "mediaType": "IMAGE",
+    "caption": "TypeError: cannot read properties of undefined.\n\nstory of my whole year.\n\n// end of file",
+    "hashtags": ["javascript", "codinghumor", "heartbreak", "devhumor", "programmerlife", "sadaesthetic", "relatable", "coding", "softwareengineer", "feelings"],
+    "cards": [
+      {
+        "size": [1080, 1080],
+        "title": "heart.js",
+        "lines": [
+          { "kind": "keyword", "text": "const her = undefined;" },
+          { "kind": "comment", "text": "// yet i keep calling her" },
+          { "text": "" },
+          { "kind": "error", "text": "TypeError: cannot read" },
+          { "kind": "error", "text": "properties of undefined" },
+          { "text": "" },
+          { "kind": "accent", "text": "story of my whole year." },
+          { "text": "" },
+          { "kind": "comment", "text": "// end of file" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d4-http-carousel",
+    "order": 4,
+    "day": "Thu",
+    "mediaType": "CAROUSEL",
+    "caption": "pick your pain. mine's the 403.\n\n// end of file",
+    "hashtags": ["webdev", "http", "codinghumor", "heartbreak", "developer", "techmemes", "sadaesthetic", "programming", "relatable", "backend"],
+    "cards": [
+      {
+        "size": [1080, 1080],
+        "title": "// 1/5",
+        "lines": [
+          { "kind": "keyword", "text": "400" },
+          { "kind": "command", "text": "Bad Request" },
+          { "text": "" },
+          { "kind": "accent", "text": "i asked for too much." }
+        ]
+      },
+      {
+        "size": [1080, 1080],
+        "title": "// 2/5",
+        "lines": [
+          { "kind": "keyword", "text": "401" },
+          { "kind": "command", "text": "Unauthorized" },
+          { "text": "" },
+          { "kind": "accent", "text": "turns out i was never" },
+          { "kind": "accent", "text": "really let in." }
+        ]
+      },
+      {
+        "size": [1080, 1080],
+        "title": "// 3/5",
+        "lines": [
+          { "kind": "keyword", "text": "403" },
+          { "kind": "command", "text": "Forbidden" },
+          { "text": "" },
+          { "kind": "accent", "text": "she saw the message." },
+          { "kind": "accent", "text": "chose silence." }
+        ]
+      },
+      {
+        "size": [1080, 1080],
+        "title": "// 4/5",
+        "lines": [
+          { "kind": "keyword", "text": "404" },
+          { "kind": "command", "text": "Not Found" },
+          { "text": "" },
+          { "kind": "accent", "text": "the version of us i keep" },
+          { "kind": "accent", "text": "looking for." }
+        ]
+      },
+      {
+        "size": [1080, 1080],
+        "title": "// 5/5",
+        "lines": [
+          { "kind": "keyword", "text": "500" },
+          { "kind": "command", "text": "Internal Server Error" },
+          { "text": "" },
+          { "kind": "accent", "text": "me, every night since." },
+          { "text": "" },
+          { "kind": "comment", "text": "// end of file" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d5-moth-fact",
+    "order": 5,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "history's first bug was a moth. mine has her name.\n\n// end of file",
+    "hashtags": ["til", "techfacts", "cybersecurity", "codinghumor", "heartbreak", "programmerlife", "nerd", "developer", "history", "relatable"],
+    "cards": [
+      {
+        "size": [1080, 1080],
+        "title": "fact.txt",
+        "lines": [
+          { "kind": "prompt", "text": "$ cat fact.txt" },
+          { "text": "" },
+          { "kind": "output", "text": "the first computer bug was a real moth, found stuck in a relay in 1947." },
+          { "text": "" },
+          { "kind": "accent", "text": "mine's been stuck in my chest for months. nobody's debugged it yet." },
+          { "text": "" },
+          { "kind": "comment", "text": "// end of file" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d6-rmrf",
+    "order": 6,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "even root can't delete this.\n\nwhat's the one thing your `rm -rf` won't take? 👇\n\n// end of file",
+    "hashtags": ["linux", "cybersecurity", "sysadmin", "codinghumor", "heartbreak", "devlife", "terminal", "programmer", "relatable", "sadaesthetic"],
+    "cards": [
+      {
+        "size": [1080, 1080],
+        "title": "zsh",
+        "lines": [
+          { "kind": "prompt", "text": "$ sudo rm -rf feelings/" },
+          { "text": "" },
+          { "kind": "error", "text": "rm: cannot remove" },
+          { "kind": "error", "text": "'feelings/her':" },
+          { "kind": "error", "text": "Operation not permitted" },
+          { "text": "" },
+          { "kind": "accent", "text": "even root can't delete this." },
+          { "text": "" },
+          { "kind": "comment", "text": "// end of file" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d7-reel-stacktrace",
+    "order": 7,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "phase": 2,
+    "caption": "every sunday i trace back where it broke. this week: line 9.\n\ndrop your line number. we debug together. 🖤",
+    "hashtags": ["python", "codinghumor", "heartbreak", "developer", "sundayvibes", "sadaesthetic", "programmerlife", "relatable", "coding", "mentalhealth"],
+    "reelScript": [
+      "Traceback (most recent call last):",
+      "  File \"life.py\", line 24",
+      "  File \"trust.py\", line 9, in let_her_in",
+      "RuntimeError: loved beyond",
+      "allocated capacity"
+    ],
+    "cards": [
+      {
+        "size": [1080, 1350],
+        "title": "Sunday Stack Trace",
+        "lines": [
+          { "kind": "output", "text": "Traceback (most recent call last):" },
+          { "kind": "output", "text": "  File \"life.py\", line 24, in <module>" },
+          { "kind": "output", "text": "  File \"trust.py\", line 9, in let_her_in" },
+          { "text": "" },
+          { "kind": "error", "text": "RuntimeError: loved beyond allocated capacity" },
+          { "text": "" },
+          { "kind": "accent", "text": "this week: line 9." }
+        ]
+      }
+    ]
+  }
+]

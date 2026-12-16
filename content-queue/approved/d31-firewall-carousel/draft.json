@@ -1,0 +1,29 @@
+{
+  "id": "d31-firewall-carousel",
+  "order": 19,
+  "day": "Wed",
+  "mediaType": "CAROUSEL",
+  "phase": 1,
+  "caption": "new firewall rules. default deny. which one do you need? 👇\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "codinghumor",
+    "heartbreak",
+    "infosec",
+    "selfcare",
+    "relatable",
+    "devlife",
+    "security",
+    "boundaries",
+    "mentalhealth"
+  ],
+  "images": [
+    "slide-1.png",
+    "slide-2.png",
+    "slide-3.png",
+    "slide-4.png",
+    "slide-5.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

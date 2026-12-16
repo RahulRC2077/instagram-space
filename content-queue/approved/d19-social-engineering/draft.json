@@ -1,0 +1,25 @@
+{
+  "id": "d19-social-engineering",
+  "order": 10,
+  "day": "Fri",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "the firewall held. the human didn't.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "socialengineering",
+    "codinghumor",
+    "heartbreak",
+    "devlife",
+    "relatable",
+    "security",
+    "sadaesthetic",
+    "hacking"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

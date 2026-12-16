@@ -1,0 +1,25 @@
+{
+  "id": "d53-encryption-fact",
+  "order": 47,
+  "day": "Thu",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "math is the only thing in this world that can't be bribed, bullied, or subpoenaed into lying. that's why they fear it.\n\n// stay awake.",
+  "hashtags": [
+    "encryption",
+    "privacy",
+    "cybersecurity",
+    "infosec",
+    "cyberpunk",
+    "cryptography",
+    "awareness",
+    "hacker",
+    "security",
+    "dystopia"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

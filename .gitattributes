@@ -1,0 +1,5 @@
+# Keep LF in the repo so the GitHub Actions Linux runner reads scripts cleanly.
+* text=auto eol=lf
+*.png binary
+*.mp4 binary
+*.ttf binary

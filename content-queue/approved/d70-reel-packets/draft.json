@@ -1,0 +1,26 @@
+{
+  "id": "d70-reel-packets",
+  "order": 72,
+  "day": "Sun",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "week four awake. i stopped routing alone.\n\n// stay awake.",
+  "hashtags": [
+    "cyberpunk",
+    "hacker",
+    "cybersecurity",
+    "sundayvibes",
+    "darkaesthetic",
+    "infosec",
+    "community",
+    "connection",
+    "developer",
+    "awakening"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 10.9
+}

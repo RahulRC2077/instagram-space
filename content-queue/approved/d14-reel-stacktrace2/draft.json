@@ -1,0 +1,26 @@
+{
+  "id": "d14-reel-stacktrace2",
+  "order": 43,
+  "day": "Sun",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "week 2. this one traces back to line 0.\n\ndrop your line number. 🖤",
+  "hashtags": [
+    "python",
+    "codinghumor",
+    "heartbreak",
+    "developer",
+    "sundayvibes",
+    "sadaesthetic",
+    "programmerlife",
+    "relatable",
+    "coding",
+    "mentalhealth"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 9.3
+}

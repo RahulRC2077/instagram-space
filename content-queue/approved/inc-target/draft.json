@@ -1,0 +1,26 @@
+{
+  "id": "inc-target",
+  "order": 75,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: Target 2013. they didn't break the retailer. they broke the air-conditioning guy.\n\nsource: public reporting; HVAC-vendor credential theft → POS malware, 2013.\n\n// trust no one. verify everything.",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "supplychain",
+    "retail",
+    "databreach",
+    "hacker",
+    "security",
+    "storytime",
+    "blueteam",
+    "thirdpartyrisk"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 13.2
+}

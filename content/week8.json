@@ -1,0 +1,147 @@
+[
+  {
+    "id": "d50-zerotrust-life",
+    "order": 50,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "zero trust isn't paranoia. it's just refusing to be the default anymore.\n\n// trust no one. verify everything.",
+    "hashtags": ["cybersecurity", "zerotrust", "privacy", "infosec", "cyberpunk", "hacker", "dystopia", "awareness", "security", "mindset"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "me.conf",
+      "lines": [
+        { "kind": "comment", "text": "# new policy" },
+        { "kind": "keyword", "text": "trust = never" },
+        { "kind": "keyword", "text": "verify = always" },
+        { "kind": "keyword", "text": "default = deny" },
+        { "text": "" },
+        { "kind": "output", "text": "not for the people. for the systems" },
+        { "kind": "output", "text": "that profit off your reflexes." },
+        { "text": "" },
+        { "kind": "accent", "text": "take back root." }
+      ]
+    }]
+  },
+  {
+    "id": "d51-reel-takeroot",
+    "order": 51,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "sudo su -",
+    "caption": "you've been running as a guest on your own life. here's how you take root back. save this.\n\n// stay awake.",
+    "hashtags": ["cybersecurity", "privacy", "infosec", "cyberpunk", "hacker", "digitalprivacy", "awareness", "security", "tips", "dystopia"],
+    "reelScript": [
+      "$ sudo su -   # take back control",
+      "",
+      "+ enable MFA everywhere",
+      "+ get a password manager",
+      "+ revoke apps you forgot",
+      "+ turn off ad personalization",
+      "+ review location permissions",
+      "",
+      "none of it is hacking.",
+      "all of it is refusing to be easy prey.",
+      "",
+      "you're root now. act like it."
+    ]
+  },
+  {
+    "id": "d52-harden-carousel",
+    "order": 52,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "5 moves. 20 minutes. you become a hard target. which do you still owe yourself? 👇\n\n// trust no one. verify everything.",
+    "hashtags": ["cybersecurity", "privacy", "infosec", "cyberpunk", "hacker", "security", "tips", "awareness", "digitalprivacy", "zerotrust"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "keyword", "text": "MFA" }, { "text": "" }, { "kind": "output", "text": "use an authenticator app," }, { "kind": "accent", "text": "not SMS. everywhere." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "keyword", "text": "PASSWORD MANAGER" }, { "text": "" }, { "kind": "output", "text": "unique, long, random." }, { "kind": "accent", "text": "stop reusing 'her birthday'." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "keyword", "text": "REVOKE ACCESS" }, { "text": "" }, { "kind": "output", "text": "that quiz from 2019 still" }, { "kind": "accent", "text": "reads your account. kill it." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "keyword", "text": "UPDATE" }, { "text": "" }, { "kind": "output", "text": "the patch exists. apply it." }, { "kind": "accent", "text": "ask Equifax what waiting costs." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "keyword", "text": "ENCRYPT + LOCK" }, { "text": "" }, { "kind": "output", "text": "full-disk encryption on." }, { "kind": "accent", "text": "your device, your keys." }, { "text": "" }, { "kind": "comment", "text": "// trust no one. verify everything." } ] }
+    ]
+  },
+  {
+    "id": "d53-encryption-fact",
+    "order": 53,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "math is the only thing in this world that can't be bribed, bullied, or subpoenaed into lying. that's why they fear it.\n\n// stay awake.",
+    "hashtags": ["encryption", "privacy", "cybersecurity", "infosec", "cyberpunk", "cryptography", "awareness", "hacker", "security", "dystopia"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "crypto.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat crypto.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "strong encryption can't be reasoned with. a correct key or nothing. no almost." },
+        { "text": "" },
+        { "kind": "accent", "text": "math is the one guard that was never for sale. protect the thing they can't crack." }
+      ]
+    }]
+  },
+  {
+    "id": "d54-logoff-radical",
+    "order": 54,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "they built a trillion-dollar machine to keep you looking. the most radical thing you can do is close the laptop.\n\n// we are not the masks.",
+    "hashtags": ["digitalwellbeing", "privacy", "cybersecurity", "cyberpunk", "infosec", "mindfulness", "awareness", "dystopia", "mentalhealth", "hacker"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "logout.sh",
+      "lines": [
+        { "kind": "prompt", "text": "$ logout --from everything" },
+        { "text": "" },
+        { "kind": "output", "text": "closing 14 tabs of other" },
+        { "kind": "output", "text": "people's lives..." },
+        { "kind": "output", "text": "disconnecting..." },
+        { "text": "" },
+        { "kind": "accent", "text": "the most radical act left" },
+        { "kind": "accent", "text": "is logging off." }
+      ]
+    }]
+  },
+  {
+    "id": "d55-revoke-prompt",
+    "order": 55,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "one permission you revoked this week. one app you deleted. tell me you took something back. 👇\n\n// stay awake.",
+    "hashtags": ["privacy", "cybersecurity", "infosec", "cyberpunk", "digitalprivacy", "awareness", "security", "dystopia", "digitalwellbeing", "hacker"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "revoked.log",
+      "lines": [
+        { "kind": "prompt", "text": "$ tail revoked.log" },
+        { "text": "" },
+        { "kind": "output", "text": "- location: off" },
+        { "kind": "output", "text": "- mic access: off" },
+        { "kind": "output", "text": "- that app: uninstalled" },
+        { "text": "" },
+        { "kind": "accent", "text": "what did you take back? 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d56-reel-rebuild",
+    "order": 56,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "Sunday Stack Trace",
+    "caption": "week three awake. hardened. quieter. mine again.\n\n// trust no one. verify everything.",
+    "hashtags": ["cyberpunk", "hacker", "cybersecurity", "sundayvibes", "darkaesthetic", "infosec", "privacy", "zerotrust", "developer", "digitalwellbeing"],
+    "reelScript": [
+      "$ systemctl status me",
+      "",
+      "firewall......... active",
+      "notifications.... silenced",
+      "attention........ reclaimed",
+      "sleep............ restoring",
+      "",
+      "not off the grid.",
+      "just no longer owned by it.",
+      "",
+      "root access: me."
+    ]
+  }
+]

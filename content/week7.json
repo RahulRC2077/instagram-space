@@ -1,0 +1,146 @@
+[
+  {
+    "id": "d43-feed-slotmachine",
+    "order": 43,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "the feed isn't broken. it works exactly as designed. that's the horror.\n\n// stay awake.",
+    "hashtags": ["cyberpunk", "attentioneconomy", "cybersecurity", "privacy", "dystopia", "infosec", "tech", "darkaesthetic", "awareness", "hacker"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "feed.algo",
+      "lines": [
+        { "kind": "keyword", "text": "while (awake) {" },
+        { "kind": "output", "text": "  serve(dopamine);" },
+        { "kind": "output", "text": "  measure(time_spent);" },
+        { "kind": "output", "text": "  never(satisfy);" },
+        { "kind": "keyword", "text": "}" },
+        { "text": "" },
+        { "kind": "accent", "text": "a slot machine you carry." },
+        { "kind": "accent", "text": "it isn't broken. it's working." }
+      ]
+    }]
+  },
+  {
+    "id": "d44-reel-connection",
+    "order": 44,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "notifications.log",
+    "caption": "47 notifications. 0 connections. the loneliest number is unread.\n\n// trust no one. verify everything.",
+    "hashtags": ["cyberpunk", "hacker", "cybersecurity", "lonely", "darkaesthetic", "infosec", "dystopia", "mentalhealth", "developer", "insomnia"],
+    "reelScript": [
+      "$ notifications --count",
+      "",
+      "47 unread.",
+      "",
+      "likes. tags. 'someone viewed you.'",
+      "a dozen apps begging me back.",
+      "",
+      "not one of them a person.",
+      "not one of them asking",
+      "if i'm okay.",
+      "",
+      "noise isn't connection, friend."
+    ]
+  },
+  {
+    "id": "d45-scroll-carousel",
+    "order": 45,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "5 hooks in your pocket, engineered by people smarter than both of us. recognize any? 👇\n\n// stay awake.",
+    "hashtags": ["attentioneconomy", "cyberpunk", "privacy", "cybersecurity", "dystopia", "infosec", "awareness", "tech", "digitalwellbeing", "hacker"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "keyword", "text": "infinite scroll" }, { "text": "" }, { "kind": "accent", "text": "no bottom. no reason" }, { "kind": "accent", "text": "to ever stop." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "keyword", "text": "variable rewards" }, { "text": "" }, { "kind": "accent", "text": "maybe the next one's" }, { "kind": "accent", "text": "good. the slot machine's trick." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "keyword", "text": "streaks" }, { "text": "" }, { "kind": "accent", "text": "they made guilt a" }, { "kind": "accent", "text": "feature. don't break it." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "keyword", "text": "the red dot" }, { "text": "" }, { "kind": "accent", "text": "manufactured urgency." }, { "kind": "accent", "text": "your brain can't ignore it." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "keyword", "text": "FOMO feed" }, { "text": "" }, { "kind": "accent", "text": "everyone's living more" }, { "kind": "accent", "text": "than you. by design." }, { "text": "" }, { "kind": "comment", "text": "// stay awake." } ] }
+    ]
+  },
+  {
+    "id": "d46-attention-fact",
+    "order": 46,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "your attention is the only thing you own that they haven't figured out how to copy. so they just take it.\n\n// trust no one. verify everything.",
+    "hashtags": ["attentioneconomy", "privacy", "cybersecurity", "cyberpunk", "dystopia", "infosec", "awareness", "tech", "digitalwellbeing", "hacker"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "attention.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat attention.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "the average person checks their phone ~100+ times a day. each glance is sold before you blink." },
+        { "text": "" },
+        { "kind": "accent", "text": "they don't want your money first. they want your minutes. money follows." }
+      ]
+    }]
+  },
+  {
+    "id": "d47-metadata",
+    "order": 47,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "they don't need to read the message. who, when, and how often tells them everything.\n\n// stay awake.",
+    "hashtags": ["privacy", "metadata", "surveillance", "cybersecurity", "infosec", "cyberpunk", "dystopia", "dataprivacy", "awareness", "hacker"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "metadata.log",
+      "lines": [
+        { "kind": "comment", "text": "# they don't read the words" },
+        { "kind": "output", "text": "FROM: you" },
+        { "kind": "output", "text": "TO: her" },
+        { "kind": "output", "text": "TIME: 2:47am" },
+        { "kind": "output", "text": "FREQUENCY: every night" },
+        { "text": "" },
+        { "kind": "accent", "text": "the metadata already told" },
+        { "kind": "accent", "text": "the whole story." }
+      ]
+    }]
+  },
+  {
+    "id": "d48-2am-app-prompt",
+    "order": 48,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "which app owns your 2am? be honest. then revoke it. 👇\n\n// we are not the masks.",
+    "hashtags": ["digitalwellbeing", "privacy", "cybersecurity", "cyberpunk", "infosec", "awareness", "dystopia", "mentalhealth", "tech", "hacker"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "screentime",
+      "lines": [
+        { "kind": "prompt", "text": "$ screentime --after 00:00" },
+        { "text": "" },
+        { "kind": "output", "text": "one app. every night." },
+        { "kind": "output", "text": "it knows you better than" },
+        { "kind": "output", "text": "the people you love." },
+        { "text": "" },
+        { "kind": "accent", "text": "which one owns your 2am? 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d49-reel-stayawake",
+    "order": 49,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "Sunday Stack Trace",
+    "caption": "week two awake. seeing it is the first patch.\n\n// stay awake.",
+    "hashtags": ["cyberpunk", "hacker", "cybersecurity", "sundayvibes", "darkaesthetic", "infosec", "dystopia", "digitalwellbeing", "developer", "privacy"],
+    "reelScript": [
+      "$ diff them us",
+      "",
+      "they optimize for your time.",
+      "you optimize for... what?",
+      "",
+      "whose metrics are you living in?",
+      "",
+      "first patch: notice the cage.",
+      "second patch: find the door.",
+      "",
+      "stay awake, friend."
+    ]
+  }
+]

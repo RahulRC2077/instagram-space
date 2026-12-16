@@ -1,0 +1,145 @@
+[
+  {
+    "id": "d78-hacker-ethic",
+    "order": 78,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "a hacker isn't a criminal. a hacker is someone who refuses to accept that a thing can only work one way.\n\n// stay awake.",
+    "hashtags": ["hacker", "cybersecurity", "cyberpunk", "infosec", "hackerethic", "curiosity", "developer", "tech", "darkaesthetic", "mindset"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "ethic.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ define hacker" },
+        { "text": "" },
+        { "kind": "output", "text": "NOT: someone who steals." },
+        { "kind": "output", "text": "YES: someone who asks" },
+        { "kind": "output", "text": "'...but what if it didn't?'" },
+        { "text": "" },
+        { "kind": "accent", "text": "curiosity is the whole craft." }
+      ]
+    }]
+  },
+  {
+    "id": "d79-reel-firsttime",
+    "order": 79,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "first_time.log",
+    "caption": "you never forget the first time you made a machine do something it wasn't supposed to. that spark is the whole reason.\n\n// stay awake.",
+    "hashtags": ["hacker", "cybersecurity", "cyberpunk", "coding", "infosec", "curiosity", "developer", "tech", "ctf", "learning"],
+    "reelScript": [
+      "// the first time",
+      "",
+      "you changed one value",
+      "and the screen did something",
+      "nobody told it to do.",
+      "",
+      "not to break it.",
+      "to understand it.",
+      "",
+      "that spark at 2am?",
+      "that's the whole reason.",
+      "keep chasing it, friend."
+    ]
+  },
+  {
+    "id": "d80-commandments-carousel",
+    "order": 80,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "the only commandments that ever made sense to me. which one do you live by? 👇\n\n// stay awake.",
+    "hashtags": ["hacker", "cybersecurity", "cyberpunk", "infosec", "hackerethic", "curiosity", "developer", "learning", "tech", "mindset"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "keyword", "text": "I." }, { "text": "" }, { "kind": "accent", "text": "be curious." }, { "kind": "accent", "text": "about everything." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "keyword", "text": "II." }, { "text": "" }, { "kind": "accent", "text": "read the docs." }, { "kind": "accent", "text": "then read the source." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "keyword", "text": "III." }, { "text": "" }, { "kind": "accent", "text": "break it on purpose" }, { "kind": "accent", "text": "to truly learn it." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "keyword", "text": "IV." }, { "text": "" }, { "kind": "accent", "text": "share what you learn." }, { "kind": "accent", "text": "hoarding is for cowards." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "keyword", "text": "V." }, { "text": "" }, { "kind": "accent", "text": "leave it better" }, { "kind": "accent", "text": "than you found it." }, { "text": "" }, { "kind": "comment", "text": "// stay awake." } ] }
+    ]
+  },
+  {
+    "id": "d81-bug-origin-fact",
+    "order": 81,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "'hacker' started as a compliment at MIT for someone clever with machines. we took the word back once. we can again.\n\n// stay awake.",
+    "hashtags": ["hacker", "techfacts", "cybersecurity", "cyberpunk", "history", "infosec", "mit", "developer", "tech", "curiosity"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "origin.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ etymology hacker" },
+        { "text": "" },
+        { "kind": "output", "text": "'hack' meant a clever, playful fix at MIT's Tech Model Railroad Club in the 1950s-60s." },
+        { "text": "" },
+        { "kind": "accent", "text": "the word meant ingenuity before fear. definitions can be patched." }
+      ]
+    }]
+  },
+  {
+    "id": "d82-mind-exploit",
+    "order": 82,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "the most reliable exploit ever written targets the human, not the machine. the patch is the same place: awareness.\n\n// trust no one. verify everything.",
+    "hashtags": ["cybersecurity", "socialengineering", "infosec", "cyberpunk", "hacker", "awareness", "psychology", "security", "tech", "darkaesthetic"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "layer8.log",
+      "lines": [
+        { "kind": "output", "text": "patch: firewall......... done" },
+        { "kind": "output", "text": "patch: software......... done" },
+        { "kind": "error", "text": "unpatched: layer 8 (human)" },
+        { "text": "" },
+        { "kind": "output", "text": "the exploit is urgency, fear," },
+        { "kind": "output", "text": "and the wish to be helpful." },
+        { "text": "" },
+        { "kind": "accent", "text": "the mind is the exploit. and the patch." }
+      ]
+    }]
+  },
+  {
+    "id": "d83-firsthack-prompt",
+    "order": 83,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "what's the first thing you ever took apart just to see how it worked? that kid is still in there. 👇\n\n// stay awake.",
+    "hashtags": ["hacker", "cybersecurity", "cyberpunk", "curiosity", "infosec", "developer", "learning", "tech", "nostalgia", "community"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "first.log",
+      "lines": [
+        { "kind": "prompt", "text": "$ head -1 curiosity.log" },
+        { "text": "" },
+        { "kind": "output", "text": "a toy. a radio. a game save." },
+        { "kind": "output", "text": "the family PC you almost bricked." },
+        { "text": "" },
+        { "kind": "accent", "text": "what did you take apart first? 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d84-reel-curiosity",
+    "order": 84,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "Sunday Stack Trace",
+    "caption": "week six awake. curiosity didn't kill anything. it compiled.\n\n// stay awake.",
+    "hashtags": ["cyberpunk", "hacker", "cybersecurity", "sundayvibes", "darkaesthetic", "infosec", "curiosity", "developer", "learning", "tech"],
+    "reelScript": [
+      "$ man curiosity",
+      "",
+      "they told you it killed the cat.",
+      "",
+      "they left out the part where",
+      "it built every good thing",
+      "you've ever used.",
+      "",
+      "curiosity didn't kill anything.",
+      "it compiled.",
+      "",
+      "stay curious, friend."
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "d64-not-alone",
+  "order": 65,
+  "day": "Mon",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "turns out the signal was never just mine. you heard it too. that changes everything.\n\n// we are not the masks.",
+  "hashtags": [
+    "cyberpunk",
+    "cybersecurity",
+    "community",
+    "infosec",
+    "darkaesthetic",
+    "developer",
+    "hacker",
+    "awakening",
+    "connection",
+    "tech"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

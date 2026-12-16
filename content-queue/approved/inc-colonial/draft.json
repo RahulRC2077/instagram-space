@@ -1,0 +1,26 @@
+{
+  "id": "inc-colonial",
+  "order": 39,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: Colonial Pipeline. one leaked password, no MFA, and a coastline ran out of fuel.\n\nsource: public reporting; DarkSide ransomware, 2021.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "ransomware",
+    "darkside",
+    "mfa",
+    "hacking",
+    "security",
+    "storytime",
+    "blueteam",
+    "criticalinfrastructure"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 11.8
+}

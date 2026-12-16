@@ -1,0 +1,26 @@
+{
+  "id": "d23-reel-impostor",
+  "order": 12,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "everyone's just reading the docs at 2am and hoping. you're not behind. 🖤",
+  "hashtags": [
+    "codinghumor",
+    "impostorsyndrome",
+    "devlife",
+    "programmer",
+    "heartbreak",
+    "relatable",
+    "mentalhealth",
+    "coding",
+    "softwaredeveloper",
+    "techtwitter"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 10.6
+}

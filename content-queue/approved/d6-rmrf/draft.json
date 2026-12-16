@@ -1,0 +1,25 @@
+{
+  "id": "d6-rmrf",
+  "order": 15,
+  "day": "Sat",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "even root can't delete this.\n\nwhat's the one thing your `rm -rf` won't take? 👇\n\n// end of file",
+  "hashtags": [
+    "linux",
+    "cybersecurity",
+    "sysadmin",
+    "codinghumor",
+    "heartbreak",
+    "devlife",
+    "terminal",
+    "programmer",
+    "relatable",
+    "sadaesthetic"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

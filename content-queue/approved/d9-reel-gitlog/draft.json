@@ -1,0 +1,26 @@
+{
+  "id": "d9-reel-gitlog",
+  "order": 33,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "git log remembers everything. so do i.\n\n// end of file",
+  "hashtags": [
+    "git",
+    "codinghumor",
+    "heartbreak",
+    "programmer",
+    "devlife",
+    "sadhours",
+    "relatable",
+    "coding",
+    "softwaredeveloper",
+    "feelings"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 10.2
+}

@@ -1,0 +1,26 @@
+{
+  "id": "d16-reel-friday-deploy",
+  "order": 53,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "never deploy on a friday. never text them at midnight. same energy.\n\n// end of file",
+  "hashtags": [
+    "devops",
+    "codinghumor",
+    "heartbreak",
+    "programmer",
+    "devlife",
+    "relatable",
+    "sadhours",
+    "coding",
+    "softwareengineer",
+    "feelings"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 9
+}

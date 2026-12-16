@@ -1,0 +1,26 @@
+{
+  "id": "inc-aurora",
+  "order": 59,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: Operation Aurora. the attack that made 'APT' a household word in security.\n\nsource: MITRE ATT&CK; attributed to a China-linked group (APT17), ~2009.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "mitreattack",
+    "apt17",
+    "operationaurora",
+    "hacking",
+    "security",
+    "storytime",
+    "redteam",
+    "zeroday"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 13.3
+}

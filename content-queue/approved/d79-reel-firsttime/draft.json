@@ -1,0 +1,26 @@
+{
+  "id": "d79-reel-firsttime",
+  "order": 85,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "you never forget the first time you made a machine do something it wasn't supposed to. that spark is the whole reason.\n\n// stay awake.",
+  "hashtags": [
+    "hacker",
+    "cybersecurity",
+    "cyberpunk",
+    "coding",
+    "infosec",
+    "curiosity",
+    "developer",
+    "tech",
+    "ctf",
+    "learning"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 10.1
+}

@@ -1,0 +1,25 @@
+{
+  "id": "d76-building-prompt",
+  "order": 81,
+  "day": "Sat",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "what are you building right now — in code or in life? drop it. let's witness it. 👇\n\n// end of file",
+  "hashtags": [
+    "developer",
+    "buildinpublic",
+    "coding",
+    "cyberpunk",
+    "softwareengineer",
+    "craft",
+    "community",
+    "infosec",
+    "hacker",
+    "tech"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

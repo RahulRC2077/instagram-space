@@ -1,0 +1,26 @@
+{
+  "id": "d77-reel-futureself",
+  "order": 82,
+  "day": "Sun",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "week five awake. a commit message to whoever i'm becoming.\n\n// stay awake.",
+  "hashtags": [
+    "cyberpunk",
+    "hacker",
+    "developer",
+    "sundayvibes",
+    "darkaesthetic",
+    "cybersecurity",
+    "infosec",
+    "craft",
+    "mentalhealth",
+    "coding"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 11.9
+}

@@ -1,0 +1,26 @@
+{
+  "id": "inc-stuxnet",
+  "order": 13,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: Stuxnet. the first malware to break something physical — and lie about it the whole time.\n\nsource: MITRE ATT&CK (Stuxnet), ~2010.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "mitreattack",
+    "stuxnet",
+    "ics",
+    "scada",
+    "hacking",
+    "security",
+    "storytime",
+    "malware"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 13.6
+}

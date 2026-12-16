@@ -1,0 +1,25 @@
+{
+  "id": "d67-opensource-fact",
+  "order": 69,
+  "day": "Thu",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "'given enough eyeballs, all bugs are shallow.' the most secure things on earth are the ones we built in the open, together.\n\n// stay awake.",
+  "hashtags": [
+    "opensource",
+    "cybersecurity",
+    "cyberpunk",
+    "developer",
+    "infosec",
+    "techfacts",
+    "community",
+    "coding",
+    "hacker",
+    "linux"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

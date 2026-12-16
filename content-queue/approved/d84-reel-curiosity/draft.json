@@ -1,0 +1,26 @@
+{
+  "id": "d84-reel-curiosity",
+  "order": 92,
+  "day": "Sun",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "week six awake. curiosity didn't kill anything. it compiled.\n\n// stay awake.",
+  "hashtags": [
+    "cyberpunk",
+    "hacker",
+    "cybersecurity",
+    "sundayvibes",
+    "darkaesthetic",
+    "infosec",
+    "curiosity",
+    "developer",
+    "learning",
+    "tech"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 9.9
+}

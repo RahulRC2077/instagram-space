@@ -1,0 +1,25 @@
+{
+  "id": "d18-qwerty-fact",
+  "order": 8,
+  "day": "Thu",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "built to slow you down on purpose. ever been in a relationship like that?\n\n// end of file",
+  "hashtags": [
+    "til",
+    "techfacts",
+    "codinghumor",
+    "programmerlife",
+    "heartbreak",
+    "nerd",
+    "developer",
+    "history",
+    "relatable",
+    "keyboard"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

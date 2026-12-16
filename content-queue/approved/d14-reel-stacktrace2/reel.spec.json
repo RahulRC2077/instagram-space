@@ -1,0 +1,1 @@
+{"script":["Traceback (most recent call last):","  File \"me.py\", line 0, in __init__","","AttributeError: 'self' has no","attribute 'closure'","","still can't instantiate peace.","this week: line 0."],"title":"Sunday Stack Trace","handle":"git.commit.to.heal"}

@@ -1,0 +1,26 @@
+{
+  "id": "d21-reel-stacktrace3",
+  "order": 63,
+  "day": "Sun",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "week 3. the recursion finally hit its base case.\n\ndrop your line number. 🖤",
+  "hashtags": [
+    "python",
+    "codinghumor",
+    "heartbreak",
+    "developer",
+    "sundayvibes",
+    "sadaesthetic",
+    "programmerlife",
+    "relatable",
+    "coding",
+    "mentalhealth"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 9.1
+}

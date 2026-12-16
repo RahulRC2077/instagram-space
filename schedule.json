@@ -1,0 +1,5 @@
+{
+  "slots": ["09:00", "14:00", "20:00"],
+  "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "note": "Local time. One approved post is published per slot that has passed today. Catches up missed slots. Max posts/day = number of slots."
+}

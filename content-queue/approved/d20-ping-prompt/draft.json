@@ -1,0 +1,25 @@
+{
+  "id": "d20-ping-prompt",
+  "order": 11,
+  "day": "Sat",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "who are you still pinging that never responds? 👇\n\n// end of file",
+  "hashtags": [
+    "codinghumor",
+    "heartbreak",
+    "devlife",
+    "relatable",
+    "programmerlife",
+    "sadaesthetic",
+    "sysadmin",
+    "developer",
+    "feelings",
+    "networking"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

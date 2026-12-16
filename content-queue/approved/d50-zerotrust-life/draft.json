@@ -1,0 +1,25 @@
+{
+  "id": "d50-zerotrust-life",
+  "order": 44,
+  "day": "Mon",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "zero trust isn't paranoia. it's just refusing to be the default anymore.\n\n// trust no one. verify everything.",
+  "hashtags": [
+    "cybersecurity",
+    "zerotrust",
+    "privacy",
+    "infosec",
+    "cyberpunk",
+    "hacker",
+    "dystopia",
+    "awareness",
+    "security",
+    "mindset"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

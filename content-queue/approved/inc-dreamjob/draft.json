@@ -1,0 +1,26 @@
+{
+  "id": "inc-dreamjob",
+  "order": 20,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: Operation Dream Job. the lure was your dream offer. the payload was malware.\n\nsource: MITRE ATT&CK Campaign C0022, attributed to Lazarus Group.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "mitreattack",
+    "lazarusgroup",
+    "phishing",
+    "socialengineering",
+    "hacking",
+    "security",
+    "storytime",
+    "redteam"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 12.9
+}

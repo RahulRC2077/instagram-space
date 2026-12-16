@@ -1,0 +1,26 @@
+{
+  "id": "d42-reel-masks",
+  "order": 32,
+  "day": "Sun",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "week one awake. the mask comes off slow.\n\n// we are not the masks.",
+  "hashtags": [
+    "cyberpunk",
+    "hacker",
+    "cybersecurity",
+    "sundayvibes",
+    "darkaesthetic",
+    "infosec",
+    "dystopia",
+    "awakening",
+    "developer",
+    "privacy"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 11.2
+}

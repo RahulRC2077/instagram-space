@@ -1,0 +1,26 @@
+{
+  "id": "d63-reel-finale",
+  "order": 62,
+  "day": "Sun",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "two months. went in to fix a broken heart. came out awake. you came with me. that's the signal.\n\n// stay awake. stay human.",
+  "hashtags": [
+    "cyberpunk",
+    "hacker",
+    "cybersecurity",
+    "sundayvibes",
+    "darkaesthetic",
+    "infosec",
+    "dystopia",
+    "awakening",
+    "developer",
+    "humanity"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 11.3
+}

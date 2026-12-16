@@ -1,0 +1,26 @@
+{
+  "id": "inc-sunburst",
+  "order": 2,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: SUNBURST. the attack came signed, trusted, and installed by the victims themselves.\n\nsource: MITRE ATT&CK Campaign C0024 (SolarWinds Compromise), attributed to APT29.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "mitreattack",
+    "apt29",
+    "supplychain",
+    "hacking",
+    "redteam",
+    "blueteam",
+    "security",
+    "storytime"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 13.3
+}

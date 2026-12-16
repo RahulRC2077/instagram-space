@@ -1,0 +1,26 @@
+{
+  "id": "inc-equifax",
+  "order": 49,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: Equifax. the patch existed for months. nobody applied it. 147M people paid for it.\n\nsource: public reporting; Apache Struts CVE-2017-5638, 2017.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "equifax",
+    "patchmanagement",
+    "cve",
+    "hacking",
+    "security",
+    "storytime",
+    "blueteam",
+    "databreach"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 12.1
+}

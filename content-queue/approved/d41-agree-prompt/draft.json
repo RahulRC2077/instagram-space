@@ -1,0 +1,25 @@
+{
+  "id": "d41-agree-prompt",
+  "order": 31,
+  "day": "Sat",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "what's one thing you agreed to without reading? i'll start: all of it. 👇\n\n// we are not the masks.",
+  "hashtags": [
+    "privacy",
+    "cybersecurity",
+    "surveillance",
+    "infosec",
+    "cyberpunk",
+    "awareness",
+    "dystopia",
+    "tech",
+    "dataprivacy",
+    "hacker"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

@@ -1,0 +1,50 @@
+name: post-to-instagram
+
+# Runs in the cloud on a fixed schedule — posts whether or not your PC is on.
+# Times are UTC. Default slots below map to 09:00 / 14:00 / 20:00 IST (UTC+5:30).
+# Adjust the cron lines if your local posting times or timezone differ.
+on:
+  schedule:
+    - cron: '30 3 * * *'    # 09:00 IST
+    - cron: '30 8 * * *'    # 14:00 IST
+    - cron: '30 14 * * *'   # 20:00 IST
+  workflow_dispatch: {}      # lets you (or a test) run it on demand
+
+concurrency:
+  group: ig-post
+  cancel-in-progress: false
+
+permissions:
+  contents: write            # to commit the queue advance back
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Publish next approved post
+        env:
+          IG_HANDLE: ${{ secrets.IG_HANDLE }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_APP_ID: ${{ secrets.IG_APP_ID }}
+          IG_APP_SECRET: ${{ secrets.IG_APP_SECRET }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MEDIA_HOST: catbox
+          FIRST_COMMENT: 'on'
+          STORY_RESHARE: 'on'
+        run: node src/ci-post.js
+
+      - name: Commit queue advance
+        run: |
+          git config user.name "ig-bot"
+          git config user.email "noreply@github.com"
+          git add -A
+          git commit -m "post: advance queue [skip ci]" || echo "nothing to commit"
+          git push

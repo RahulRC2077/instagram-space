@@ -1,0 +1,1 @@
+{"script":["$ git log --oneline us","","a1f3c9 first hello","7d2e01 our first inside joke","c88b44 'we should slow down'","e90f12 last seen typing...","000000 force push. history gone.","","git remembers everything.","so do i."],"title":"git log --us","handle":"git.commit.to.heal"}

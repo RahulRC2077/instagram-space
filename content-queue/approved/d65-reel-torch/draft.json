@@ -1,0 +1,26 @@
+{
+  "id": "d65-reel-torch",
+  "order": 66,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "a junior asked me how i learned. i said: stay curious, stay kind, read the error. pass it on.\n\n// stay awake.",
+  "hashtags": [
+    "cybersecurity",
+    "mentorship",
+    "developer",
+    "cyberpunk",
+    "infosec",
+    "coding",
+    "community",
+    "hacker",
+    "career",
+    "tech"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 11.5
+}

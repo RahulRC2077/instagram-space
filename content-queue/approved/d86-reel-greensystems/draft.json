@@ -1,0 +1,26 @@
+{
+  "id": "d86-reel-greensystems",
+  "order": 94,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "a quiet night. everything green. i forgot this was possible.\n\n// stay awake. stay okay.",
+  "hashtags": [
+    "cyberpunk",
+    "developer",
+    "cybersecurity",
+    "mentalhealth",
+    "healing",
+    "infosec",
+    "darkaesthetic",
+    "selfcare",
+    "hacker",
+    "peace"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 9.8
+}

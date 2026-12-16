@@ -1,0 +1,146 @@
+[
+  {
+    "id": "d71-build-again",
+    "order": 71,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "i'm building again. not for the metrics. for the handful of people it'll actually help.\n\n// stay awake.",
+    "hashtags": ["developer", "coding", "cyberpunk", "buildinpublic", "cybersecurity", "softwareengineer", "infosec", "craft", "hacker", "tech"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "main.go",
+      "lines": [
+        { "kind": "prompt", "text": "$ git init something-honest" },
+        { "text": "" },
+        { "kind": "output", "text": "not for the funding." },
+        { "kind": "output", "text": "not for the growth chart." },
+        { "text": "" },
+        { "kind": "keyword", "text": "for (person of us) {" },
+        { "kind": "output", "text": "  make(their_day, easier);" },
+        { "kind": "keyword", "text": "}" },
+        { "text": "" },
+        { "kind": "accent", "text": "building for people again." }
+      ]
+    }]
+  },
+  {
+    "id": "d72-reel-shipsmall",
+    "order": 72,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "deploy honest",
+    "caption": "ship small. ship honest. the dopamine of a real thing beats the dopamine they sell you.\n\n// stay awake.",
+    "hashtags": ["developer", "coding", "buildinpublic", "cyberpunk", "softwareengineer", "cybersecurity", "craft", "infosec", "hacker", "tech"],
+    "reelScript": [
+      "$ ./ship.sh --honest",
+      "",
+      "no dark patterns",
+      "no 'we value your privacy' lies",
+      "no engagement traps",
+      "",
+      "just a small thing",
+      "that does what it says.",
+      "",
+      "turns out that's rare enough",
+      "to feel radical. deploying..."
+    ]
+  },
+  {
+    "id": "d73-smells-carousel",
+    "order": 73,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "code smells that are also life smells. which one's running in prod for you? 👇\n\n// end of file",
+    "hashtags": ["developer", "coding", "codinghumor", "cyberpunk", "softwareengineer", "cleancode", "craft", "infosec", "hacker", "relatable"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "error", "text": "god object" }, { "text": "" }, { "kind": "accent", "text": "one thing holding" }, { "kind": "accent", "text": "all your worth." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "error", "text": "tight coupling" }, { "text": "" }, { "kind": "accent", "text": "can't change without" }, { "kind": "accent", "text": "breaking everything." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "error", "text": "no tests" }, { "text": "" }, { "kind": "accent", "text": "shipping on hope" }, { "kind": "accent", "text": "and good vibes." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "error", "text": "magic numbers" }, { "text": "" }, { "kind": "accent", "text": "doing things for reasons" }, { "kind": "accent", "text": "you forgot." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "error", "text": "dead code" }, { "text": "" }, { "kind": "accent", "text": "habits you kept" }, { "kind": "accent", "text": "long after they ran." }, { "text": "" }, { "kind": "comment", "text": "// refactor your life too" } ] }
+    ]
+  },
+  {
+    "id": "d74-cobol-fact",
+    "order": 74,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "trillions of dollars still move on code older than your parents. the quiet old systems run the world.\n\n// end of file",
+    "hashtags": ["developer", "coding", "techfacts", "cobol", "cyberpunk", "softwareengineer", "history", "infosec", "legacycode", "tech"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "legacy.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat legacy.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "a huge share of the world's banking still runs on COBOL, written decades before you were born." },
+        { "text": "" },
+        { "kind": "accent", "text": "the quiet, unglamorous things hold everything up. people too." }
+      ]
+    }]
+  },
+  {
+    "id": "d75-quiet-systems",
+    "order": 75,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "nobody posts about the service that just works. the quiet ones carry the load. be one.\n\n// stay awake.",
+    "hashtags": ["developer", "cyberpunk", "cybersecurity", "softwareengineer", "infosec", "craft", "mindset", "hacker", "tech", "coding"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "uptime",
+      "lines": [
+        { "kind": "prompt", "text": "$ uptime --unsung" },
+        { "text": "" },
+        { "kind": "output", "text": "the db that never went down." },
+        { "kind": "output", "text": "the cron no one thanks." },
+        { "kind": "output", "text": "the person who just shows up." },
+        { "text": "" },
+        { "kind": "accent", "text": "quiet reliability is a flex." }
+      ]
+    }]
+  },
+  {
+    "id": "d76-building-prompt",
+    "order": 76,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "what are you building right now — in code or in life? drop it. let's witness it. 👇\n\n// end of file",
+    "hashtags": ["developer", "buildinpublic", "coding", "cyberpunk", "softwareengineer", "craft", "community", "infosec", "hacker", "tech"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "WIP.md",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat WIP.md" },
+        { "text": "" },
+        { "kind": "output", "text": "// something small" },
+        { "kind": "output", "text": "// something honest" },
+        { "kind": "output", "text": "// something that's mine" },
+        { "text": "" },
+        { "kind": "accent", "text": "what are you building? 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d77-reel-futureself",
+    "order": 77,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "Sunday Stack Trace",
+    "caption": "week five awake. a commit message to whoever i'm becoming.\n\n// stay awake.",
+    "hashtags": ["cyberpunk", "hacker", "developer", "sundayvibes", "darkaesthetic", "cybersecurity", "infosec", "craft", "mentalhealth", "coding"],
+    "reelScript": [
+      "$ git commit -m 'note to future me'",
+      "",
+      "- you rebuilt from the crash",
+      "- you stopped living in metrics",
+      "- you started making real things",
+      "",
+      "if you're reading this",
+      "and you've regressed:",
+      "just re-run the awakening.",
+      "",
+      "the signal's still here. stay awake."
+    ]
+  }
+]

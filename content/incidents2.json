@@ -1,0 +1,74 @@
+[
+  {
+    "id": "inc-equifax",
+    "order": 53.5,
+    "day": "Sat",
+    "mediaType": "REEL",
+    "reelTitle": "incident_equifax.log",
+    "caption": "storytime: Equifax. the patch existed for months. nobody applied it. 147M people paid for it.\n\nsource: public reporting; Apache Struts CVE-2017-5638, 2017.\n\n// end of file",
+    "hashtags": ["cybersecurity", "infosec", "equifax", "patchmanagement", "cve", "hacking", "security", "storytime", "blueteam", "databreach"],
+    "reelScript": [
+      "// storytime: Equifax, 2017",
+      "",
+      "a critical Apache Struts bug",
+      "(CVE-2017-5638) had a fix",
+      "available for two months.",
+      "",
+      "it never got applied.",
+      "",
+      "attackers walked in and took",
+      "~147 million people's data.",
+      "",
+      "the exploit was a missed patch.",
+      "update the thing. today."
+    ]
+  },
+  {
+    "id": "inc-aurora",
+    "order": 60.5,
+    "day": "Sat",
+    "mediaType": "REEL",
+    "reelTitle": "incident_aurora.log",
+    "caption": "storytime: Operation Aurora. the attack that made 'APT' a household word in security.\n\nsource: MITRE ATT&CK; attributed to a China-linked group (APT17), ~2009.\n\n// end of file",
+    "hashtags": ["cybersecurity", "infosec", "mitreattack", "apt17", "operationaurora", "hacking", "security", "storytime", "redteam", "zeroday"],
+    "reelScript": [
+      "// storytime: Operation Aurora, 2009",
+      "",
+      "a zero-day in Internet Explorer",
+      "(CVE-2010-0249) opened the door",
+      "to Google and ~20 other firms.",
+      "",
+      "the goal: source code and",
+      "dissidents' inboxes.",
+      "",
+      "it's why we all say 'APT' now.",
+      "",
+      "MITRE ATT&CK: APT17 (China-linked)",
+      "the quiet ones go for the keys."
+    ]
+  },
+  {
+    "id": "inc-log4shell",
+    "order": 63.5,
+    "day": "Sat",
+    "mediaType": "REEL",
+    "reelTitle": "incident_log4shell.log",
+    "caption": "storytime: Log4Shell. one line in a log message could run anything. the whole internet patched that weekend.\n\nsource: public reporting; CVE-2021-44228 (Apache Log4j), Dec 2021.\n\n// end of file",
+    "hashtags": ["cybersecurity", "infosec", "log4shell", "log4j", "cve", "hacking", "security", "storytime", "blueteam", "rce"],
+    "reelScript": [
+      "// storytime: Log4Shell, Dec 2021",
+      "",
+      "a logging library (Log4j) would",
+      "execute text it was asked to log.",
+      "",
+      "paste one string into a chat,",
+      "a username, a user-agent...",
+      "and the server ran your code.",
+      "",
+      "CVE-2021-44228. everywhere at once.",
+      "",
+      "the whole internet patched that",
+      "weekend. even your coffee machine."
+    ]
+  }
+]

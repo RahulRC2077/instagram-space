@@ -1,0 +1,25 @@
+{
+  "id": "d88-firstmsg-fact",
+  "order": 97,
+  "day": "Thu",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "every system you love started as something small that barely worked. so did you. keep going.\n\n// stay awake.",
+  "hashtags": [
+    "techfacts",
+    "cyberpunk",
+    "developer",
+    "cybersecurity",
+    "infosec",
+    "history",
+    "motivation",
+    "hacker",
+    "tech",
+    "healing"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

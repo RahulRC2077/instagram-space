@@ -1,0 +1,25 @@
+{
+  "id": "d26-password-reset",
+  "order": 78,
+  "day": "Fri",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "new password. can't contain any part of the old one. that's the rule. that's the healing.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "codinghumor",
+    "heartbreak",
+    "infosec",
+    "devlife",
+    "relatable",
+    "security",
+    "programmer",
+    "sadaesthetic",
+    "selfcare"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

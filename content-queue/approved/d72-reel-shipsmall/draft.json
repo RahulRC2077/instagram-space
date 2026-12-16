@@ -1,0 +1,26 @@
+{
+  "id": "d72-reel-shipsmall",
+  "order": 76,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "ship small. ship honest. the dopamine of a real thing beats the dopamine they sell you.\n\n// stay awake.",
+  "hashtags": [
+    "developer",
+    "coding",
+    "buildinpublic",
+    "cyberpunk",
+    "softwareengineer",
+    "cybersecurity",
+    "craft",
+    "infosec",
+    "hacker",
+    "tech"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 10.1
+}

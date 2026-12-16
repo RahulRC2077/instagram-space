@@ -1,0 +1,29 @@
+{
+  "id": "d59-unquantified-carousel",
+  "order": 56,
+  "day": "Wed",
+  "mediaType": "CAROUSEL",
+  "phase": 1,
+  "caption": "5 things no algorithm can measure. which one did you forget you needed? 👇\n\n// we are not the masks.",
+  "hashtags": [
+    "cyberpunk",
+    "digitalwellbeing",
+    "cybersecurity",
+    "darkaesthetic",
+    "mentalhealth",
+    "infosec",
+    "humanity",
+    "mindfulness",
+    "developer",
+    "connection"
+  ],
+  "images": [
+    "slide-1.png",
+    "slide-2.png",
+    "slide-3.png",
+    "slide-4.png",
+    "slide-5.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

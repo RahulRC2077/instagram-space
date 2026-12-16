@@ -1,0 +1,25 @@
+{
+  "id": "d12-zero-trust",
+  "order": 5,
+  "day": "Fri",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "zero trust. should've deployed it sooner.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "codinghumor",
+    "heartbreak",
+    "devlife",
+    "sysadmin",
+    "relatable",
+    "programmer",
+    "sadaesthetic",
+    "security"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

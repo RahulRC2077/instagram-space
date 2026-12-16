@@ -1,0 +1,25 @@
+{
+  "id": "d43-feed-slotmachine",
+  "order": 34,
+  "day": "Mon",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "the feed isn't broken. it works exactly as designed. that's the horror.\n\n// stay awake.",
+  "hashtags": [
+    "cyberpunk",
+    "attentioneconomy",
+    "cybersecurity",
+    "privacy",
+    "dystopia",
+    "infosec",
+    "tech",
+    "darkaesthetic",
+    "awareness",
+    "hacker"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

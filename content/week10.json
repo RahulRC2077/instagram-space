@@ -1,0 +1,144 @@
+[
+  {
+    "id": "d64-not-alone",
+    "order": 64,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "turns out the signal was never just mine. you heard it too. that changes everything.\n\n// we are not the masks.",
+    "hashtags": ["cyberpunk", "cybersecurity", "community", "infosec", "darkaesthetic", "developer", "hacker", "awakening", "connection", "tech"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "nmap -sn us",
+      "lines": [
+        { "kind": "prompt", "text": "$ nmap -sn awake/24" },
+        { "text": "" },
+        { "kind": "output", "text": "host up ... you" },
+        { "kind": "output", "text": "host up ... them" },
+        { "kind": "output", "text": "host up ... more than i thought" },
+        { "text": "" },
+        { "kind": "accent", "text": "i wasn't the only node awake." },
+        { "kind": "accent", "text": "neither are you." }
+      ]
+    }]
+  },
+  {
+    "id": "d65-reel-torch",
+    "order": 65,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "mentor.log",
+    "caption": "a junior asked me how i learned. i said: stay curious, stay kind, read the error. pass it on.\n\n// stay awake.",
+    "hashtags": ["cybersecurity", "mentorship", "developer", "cyberpunk", "infosec", "coding", "community", "hacker", "career", "tech"],
+    "reelScript": [
+      "$ teach --what-i-know",
+      "",
+      "a junior asked me how i did it.",
+      "",
+      "> read the error, not your fear",
+      "> break it on purpose to learn it",
+      "> share everything you figure out",
+      "> be kind. the field is small.",
+      "",
+      "the signal only survives",
+      "if you pass it on."
+    ]
+  },
+  {
+    "id": "d66-awake-carousel",
+    "order": 66,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "5 signs someone's actually awake. tag one who is. 👇\n\n// we are not the masks.",
+    "hashtags": ["cyberpunk", "mindset", "cybersecurity", "darkaesthetic", "awareness", "infosec", "developer", "community", "hacker", "humanity"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "keyword", "text": "they ask 'why'" }, { "text": "" }, { "kind": "accent", "text": "not just 'how'." }, { "kind": "accent", "text": "defaults make them itch." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "keyword", "text": "they read the terms" }, { "text": "" }, { "kind": "accent", "text": "at least once." }, { "kind": "accent", "text": "and got quietly angry." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "keyword", "text": "they can be bored" }, { "text": "" }, { "kind": "accent", "text": "without reaching" }, { "kind": "accent", "text": "for the glow." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "keyword", "text": "they protect others' data" }, { "text": "" }, { "kind": "accent", "text": "like it's their own." }, { "kind": "accent", "text": "because it basically is." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "keyword", "text": "they stay kind" }, { "text": "" }, { "kind": "accent", "text": "seeing the system" }, { "kind": "accent", "text": "didn't make them cruel." }, { "text": "" }, { "kind": "comment", "text": "// we are not the masks." } ] }
+    ]
+  },
+  {
+    "id": "d67-opensource-fact",
+    "order": 67,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "'given enough eyeballs, all bugs are shallow.' the most secure things on earth are the ones we built in the open, together.\n\n// stay awake.",
+    "hashtags": ["opensource", "cybersecurity", "cyberpunk", "developer", "infosec", "techfacts", "community", "coding", "hacker", "linux"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "foss.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat foss.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "Linus's Law: 'given enough eyeballs, all bugs are shallow.' open code, watched by many, gets stronger." },
+        { "text": "" },
+        { "kind": "accent", "text": "the things built in the open, together, outlast the ones built to trap you." }
+      ]
+    }]
+  },
+  {
+    "id": "d68-culture-security",
+    "order": 68,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "the best firewall is a team that gives a damn. you can't buy that in a license.\n\n// trust no one. verify everything.",
+    "hashtags": ["cybersecurity", "infosec", "cyberpunk", "security", "developer", "culture", "awareness", "hacker", "tech", "blueteam"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "security.md",
+      "lines": [
+        { "kind": "comment", "text": "# what actually protects you" },
+        { "text": "" },
+        { "kind": "output", "text": "tools............ help" },
+        { "kind": "output", "text": "policies......... help" },
+        { "kind": "keyword", "text": "people who care.. the whole game" },
+        { "text": "" },
+        { "kind": "accent", "text": "security is a culture," },
+        { "kind": "accent", "text": "not a purchase order." }
+      ]
+    }]
+  },
+  {
+    "id": "d69-whowoke-prompt",
+    "order": 69,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "someone made you see the system for what it is. tag them. let them know it mattered. 👇\n\n// we are not the masks.",
+    "hashtags": ["cyberpunk", "community", "cybersecurity", "mentorship", "awareness", "infosec", "developer", "connection", "hacker", "humanity"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "git log --author",
+      "lines": [
+        { "kind": "prompt", "text": "$ git log --author='who woke me'" },
+        { "text": "" },
+        { "kind": "output", "text": "one teacher. one friend." },
+        { "kind": "output", "text": "one stranger online at 3am." },
+        { "text": "" },
+        { "kind": "accent", "text": "tag who woke you up. 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d70-reel-packets",
+    "order": 70,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "Sunday Stack Trace",
+    "caption": "week four awake. i stopped routing alone.\n\n// stay awake.",
+    "hashtags": ["cyberpunk", "hacker", "cybersecurity", "sundayvibes", "darkaesthetic", "infosec", "community", "connection", "developer", "awakening"],
+    "reelScript": [
+      "$ traceroute home",
+      "",
+      "hop 1: me, alone, for years",
+      "hop 2: one honest comment",
+      "hop 3: a few more awake",
+      "hop 4: something like a signal",
+      "",
+      "turns out you don't route alone.",
+      "packets travel in company.",
+      "",
+      "so do people. stay awake."
+    ]
+  }
+]

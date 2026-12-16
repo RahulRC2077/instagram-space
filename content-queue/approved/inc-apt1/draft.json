@@ -1,0 +1,26 @@
+{
+  "id": "inc-apt1",
+  "order": 96,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: APT1. the report that put a street address on a state hacking unit.\n\nsource: MITRE ATT&CK — APT1 (G0006); Mandiant's 2013 exposure of a China-linked group.\n\n// trust no one. verify everything.",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "mitreattack",
+    "apt1",
+    "espionage",
+    "hacker",
+    "security",
+    "storytime",
+    "threatintel",
+    "redteam"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 12.4
+}

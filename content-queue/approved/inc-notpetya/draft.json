@@ -1,0 +1,26 @@
+{
+  "id": "inc-notpetya",
+  "order": 7,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: NotPetya. it asked for ransom it could never honor — because it was never ransomware.\n\nsource: MITRE ATT&CK, attributed to Sandworm Team (G0034).\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "mitreattack",
+    "sandworm",
+    "ransomware",
+    "wiper",
+    "hacking",
+    "security",
+    "storytime",
+    "blueteam"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 12.5
+}

@@ -1,0 +1,25 @@
+{
+  "id": "d55-revoke-prompt",
+  "order": 51,
+  "day": "Sat",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "one permission you revoked this week. one app you deleted. tell me you took something back. 👇\n\n// stay awake.",
+  "hashtags": [
+    "privacy",
+    "cybersecurity",
+    "infosec",
+    "cyberpunk",
+    "digitalprivacy",
+    "awareness",
+    "security",
+    "dystopia",
+    "digitalwellbeing",
+    "hacker"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

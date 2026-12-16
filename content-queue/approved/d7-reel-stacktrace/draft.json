@@ -1,0 +1,26 @@
+{
+  "id": "d7-reel-stacktrace",
+  "order": 21,
+  "day": "Sun",
+  "mediaType": "REEL",
+  "phase": 2,
+  "caption": "every sunday i trace back where it broke. this week: line 9.\n\ndrop your line number. we debug together. 🖤",
+  "hashtags": [
+    "python",
+    "codinghumor",
+    "heartbreak",
+    "developer",
+    "sundayvibes",
+    "sadaesthetic",
+    "programmerlife",
+    "relatable",
+    "coding",
+    "mentalhealth"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 8.3
+}

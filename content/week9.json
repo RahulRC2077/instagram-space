@@ -1,0 +1,145 @@
+[
+  {
+    "id": "d57-person-under",
+    "order": 57,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "under every system that hurt you is a person who was just following the spec. that's the sad part. and the hopeful one.\n\n// we are not the masks.",
+    "hashtags": ["cyberpunk", "cybersecurity", "infosec", "darkaesthetic", "developer", "humanity", "dystopia", "awareness", "hacker", "tech"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "whois.sh",
+      "lines": [
+        { "kind": "prompt", "text": "$ whois the-system" },
+        { "text": "" },
+        { "kind": "output", "text": "built by: tired people" },
+        { "kind": "output", "text": "shipping: someone else's spec" },
+        { "kind": "output", "text": "owner: not who you think" },
+        { "text": "" },
+        { "kind": "accent", "text": "if people built the cage," },
+        { "kind": "accent", "text": "people can build the door." }
+      ]
+    }]
+  },
+  {
+    "id": "d58-reel-realest",
+    "order": 58,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "ping you",
+    "caption": "you. the one reading this at an hour you shouldn't be. you're the realest thing in my feed.\n\n// stay awake.",
+    "hashtags": ["cyberpunk", "hacker", "cybersecurity", "lonely", "darkaesthetic", "infosec", "mentalhealth", "developer", "connection", "2am"],
+    "reelScript": [
+      "$ ping you",
+      "",
+      "reply from you: alive",
+      "reply from you: still here",
+      "reply from you: also awake",
+      "",
+      "every ad in this feed is a lie.",
+      "every metric is theater.",
+      "",
+      "but you're real.",
+      "that's enough to keep going."
+    ]
+  },
+  {
+    "id": "d59-unquantified-carousel",
+    "order": 59,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "5 things no algorithm can measure. which one did you forget you needed? 👇\n\n// we are not the masks.",
+    "hashtags": ["cyberpunk", "digitalwellbeing", "cybersecurity", "darkaesthetic", "mentalhealth", "infosec", "humanity", "mindfulness", "developer", "connection"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "keyword", "text": "a 3am call" }, { "text": "" }, { "kind": "accent", "text": "no notification sound" }, { "kind": "accent", "text": "comes close." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "keyword", "text": "real laughter" }, { "text": "" }, { "kind": "accent", "text": "the kind no 'haha'" }, { "kind": "accent", "text": "ever captured." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "keyword", "text": "boredom" }, { "text": "" }, { "kind": "accent", "text": "where every real idea" }, { "kind": "accent", "text": "you've had came from." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "keyword", "text": "silence" }, { "text": "" }, { "kind": "accent", "text": "unmonetizable. that's" }, { "kind": "accent", "text": "why it feels illegal now." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "keyword", "text": "being known" }, { "text": "" }, { "kind": "accent", "text": "by one person. fully." }, { "kind": "accent", "text": "no dashboard tracks it." }, { "text": "" }, { "kind": "comment", "text": "// we are not the masks." } ] }
+    ]
+  },
+  {
+    "id": "d60-arpanet-fact",
+    "order": 60,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "the first thing ever sent across the internet was the word 'login'. it crashed after 'lo'. we've been trying to connect, and crashing, ever since.\n\n// stay awake.",
+    "hashtags": ["til", "techfacts", "cyberpunk", "cybersecurity", "infosec", "internet", "history", "developer", "connection", "darkaesthetic"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "arpanet.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat arpanet.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "1969: the first message sent online was meant to be 'login'. the system crashed after 'lo'." },
+        { "text": "" },
+        { "kind": "accent", "text": "the whole internet began with a cry of 'lo' — and a crash. honestly? still accurate." }
+      ]
+    }]
+  },
+  {
+    "id": "d61-touch-grass",
+    "order": 61,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "'touch grass' is a security control. offline is the one network they can't packet-sniff.\n\n// trust no one. verify everything.",
+    "hashtags": ["digitalwellbeing", "cyberpunk", "cybersecurity", "infosec", "mindfulness", "privacy", "mentalhealth", "awareness", "developer", "dystopia"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "offline.sh",
+      "lines": [
+        { "kind": "prompt", "text": "$ ifconfig down" },
+        { "text": "" },
+        { "kind": "output", "text": "no feed. no metrics." },
+        { "kind": "output", "text": "no one selling this moment." },
+        { "text": "" },
+        { "kind": "output", "text": "just air. and you. and quiet." },
+        { "text": "" },
+        { "kind": "accent", "text": "touch grass. it's a control." }
+      ]
+    }]
+  },
+  {
+    "id": "d62-real-connection-prompt",
+    "order": 62,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "name one real connection that lives entirely offline. go text them. that's the whole assignment. 👇\n\n// we are not the masks.",
+    "hashtags": ["digitalwellbeing", "cyberpunk", "cybersecurity", "mentalhealth", "connection", "infosec", "mindfulness", "humanity", "developer", "awareness"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "realones.log",
+      "lines": [
+        { "kind": "prompt", "text": "$ grep 'real' connections.log" },
+        { "text": "" },
+        { "kind": "output", "text": "the ones who'd pick up" },
+        { "kind": "output", "text": "at 3am. no app needed." },
+        { "text": "" },
+        { "kind": "accent", "text": "name one. then go text them. 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d63-reel-finale",
+    "order": 63,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "release v2.0.0",
+    "caption": "two months. went in to fix a broken heart. came out awake. you came with me. that's the signal.\n\n// stay awake. stay human.",
+    "hashtags": ["cyberpunk", "hacker", "cybersecurity", "sundayvibes", "darkaesthetic", "infosec", "dystopia", "awakening", "developer", "humanity"],
+    "reelScript": [
+      "# release notes v2.0.0",
+      "",
+      "+ debugged the heartbreak",
+      "+ found the broken system",
+      "+ took back root",
+      "+ remembered people are real",
+      "- removed the masks",
+      "",
+      "they can't patch what we see now.",
+      "",
+      "we are the processes",
+      "they can't kill. stay awake."
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "d3-undefined",
+  "order": 3,
+  "day": "Wed",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "TypeError: cannot read properties of undefined.\n\nstory of my whole year.\n\n// end of file",
+  "hashtags": [
+    "javascript",
+    "codinghumor",
+    "heartbreak",
+    "devhumor",
+    "programmerlife",
+    "sadaesthetic",
+    "relatable",
+    "coding",
+    "softwareengineer",
+    "feelings"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

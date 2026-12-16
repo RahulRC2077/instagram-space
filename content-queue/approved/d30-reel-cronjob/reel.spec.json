@@ -1,0 +1,1 @@
+{"script":["$ crontab -l","","# m  h  job","0  2  *  think_about_her.sh","","runs every night at 2am.","never fails. never skips.","","$ crontab -r","disabling the job...","we'll see if it holds."],"title":"crontab -l","handle":"git.commit.to.heal"}

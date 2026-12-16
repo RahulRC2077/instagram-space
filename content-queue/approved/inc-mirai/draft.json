@@ -1,0 +1,26 @@
+{
+  "id": "inc-mirai",
+  "order": 86,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: Mirai 2016. your baby monitor helped take down half the internet. default passwords did it.\n\nsource: public reporting; IoT botnet DDoS incl. the Dyn outage, 2016.\n\n// stay awake.",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "iot",
+    "botnet",
+    "ddos",
+    "mirai",
+    "hacker",
+    "security",
+    "storytime",
+    "defaultpassword"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 12.3
+}

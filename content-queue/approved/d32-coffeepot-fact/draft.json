@@ -1,0 +1,25 @@
+{
+  "id": "d32-coffeepot-fact",
+  "order": 22,
+  "day": "Thu",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "the first webcam existed so nobody walked to an empty coffee pot. built from longing, basically.\n\n// end of file",
+  "hashtags": [
+    "til",
+    "techfacts",
+    "codinghumor",
+    "programmerlife",
+    "heartbreak",
+    "nerd",
+    "developer",
+    "history",
+    "relatable",
+    "coffee"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

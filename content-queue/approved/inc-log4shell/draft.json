@@ -1,0 +1,26 @@
+{
+  "id": "inc-log4shell",
+  "order": 64,
+  "day": "Sat",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "storytime: Log4Shell. one line in a log message could run anything. the whole internet patched that weekend.\n\nsource: public reporting; CVE-2021-44228 (Apache Log4j), Dec 2021.\n\n// end of file",
+  "hashtags": [
+    "cybersecurity",
+    "infosec",
+    "log4shell",
+    "log4j",
+    "cve",
+    "hacking",
+    "security",
+    "storytime",
+    "blueteam",
+    "rce"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 13.8
+}

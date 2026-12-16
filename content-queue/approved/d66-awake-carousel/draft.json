@@ -1,0 +1,29 @@
+{
+  "id": "d66-awake-carousel",
+  "order": 67,
+  "day": "Wed",
+  "mediaType": "CAROUSEL",
+  "phase": 1,
+  "caption": "5 signs someone's actually awake. tag one who is. 👇\n\n// we are not the masks.",
+  "hashtags": [
+    "cyberpunk",
+    "mindset",
+    "cybersecurity",
+    "darkaesthetic",
+    "awareness",
+    "infosec",
+    "developer",
+    "community",
+    "hacker",
+    "humanity"
+  ],
+  "images": [
+    "slide-1.png",
+    "slide-2.png",
+    "slide-3.png",
+    "slide-4.png",
+    "slide-5.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

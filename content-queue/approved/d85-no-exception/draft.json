@@ -1,0 +1,25 @@
+{
+  "id": "d85-no-exception",
+  "order": 98,
+  "day": "Mon",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "her name used to throw an exception. now it just returns null, quietly. that's what healing compiles to.\n\n// end of file",
+  "hashtags": [
+    "codinghumor",
+    "heartbreak",
+    "cyberpunk",
+    "developer",
+    "healing",
+    "cybersecurity",
+    "infosec",
+    "mentalhealth",
+    "relatable",
+    "selfcare"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

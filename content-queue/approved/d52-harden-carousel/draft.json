@@ -1,0 +1,29 @@
+{
+  "id": "d52-harden-carousel",
+  "order": 46,
+  "day": "Wed",
+  "mediaType": "CAROUSEL",
+  "phase": 1,
+  "caption": "5 moves. 20 minutes. you become a hard target. which do you still owe yourself? 👇\n\n// trust no one. verify everything.",
+  "hashtags": [
+    "cybersecurity",
+    "privacy",
+    "infosec",
+    "cyberpunk",
+    "hacker",
+    "security",
+    "tips",
+    "awareness",
+    "digitalprivacy",
+    "zerotrust"
+  ],
+  "images": [
+    "slide-1.png",
+    "slide-2.png",
+    "slide-3.png",
+    "slide-4.png",
+    "slide-5.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

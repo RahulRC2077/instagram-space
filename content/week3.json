@@ -1,0 +1,144 @@
+[
+  {
+    "id": "d15-memory-leak",
+    "order": 15,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "allocated her in my heap. never called free().\n\n// end of file",
+    "hashtags": ["cpp", "codinghumor", "heartbreak", "devlife", "programmerlife", "sadaesthetic", "relatable", "developer", "coding", "feelings"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "memory.c",
+      "lines": [
+        { "kind": "keyword", "text": "Person *her = malloc(sizeof(us));" },
+        { "text": "" },
+        { "kind": "comment", "text": "// ... months pass" },
+        { "text": "" },
+        { "kind": "error", "text": "LEAK: 1 block still reachable" },
+        { "kind": "error", "text": "never freed" },
+        { "text": "" },
+        { "kind": "accent", "text": "i never called free(her)." }
+      ]
+    }]
+  },
+  {
+    "id": "d16-reel-friday-deploy",
+    "order": 16,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "deploy.sh",
+    "caption": "never deploy on a friday. never text them at midnight. same energy.\n\n// end of file",
+    "hashtags": ["devops", "codinghumor", "heartbreak", "programmer", "devlife", "relatable", "sadhours", "coding", "softwareengineer", "feelings"],
+    "reelScript": [
+      "$ ./deploy.sh --prod",
+      "",
+      "WARNING: it's friday 11pm",
+      "WARNING: you've been drinking",
+      "WARNING: you miss her",
+      "",
+      "continue anyway? [y/N] y",
+      "",
+      "sending message...",
+      "rollback impossible."
+    ]
+  },
+  {
+    "id": "d17-exceptions-carousel",
+    "order": 17,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "every relationship throws one eventually. which one got you? 👇\n\n// end of file",
+    "hashtags": ["codinghumor", "heartbreak", "developer", "programmerlife", "sadaesthetic", "relatable", "coding", "devhumor", "java", "feelings"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "error", "text": "NullReferenceException" }, { "text": "" }, { "kind": "accent", "text": "reached for someone" }, { "kind": "accent", "text": "who wasn't there." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "error", "text": "TimeoutException" }, { "text": "" }, { "kind": "accent", "text": "waited too long" }, { "kind": "accent", "text": "for a reply." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "error", "text": "StackOverflowError" }, { "text": "" }, { "kind": "accent", "text": "overthought the same" }, { "kind": "accent", "text": "night 400 times." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "error", "text": "PermissionDenied" }, { "text": "" }, { "kind": "accent", "text": "wasn't allowed back" }, { "kind": "accent", "text": "in her life." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "error", "text": "DeadlockDetected" }, { "text": "" }, { "kind": "accent", "text": "both waiting for the" }, { "kind": "accent", "text": "other to text first." }, { "text": "" }, { "kind": "comment", "text": "// end of file" } ] }
+    ]
+  },
+  {
+    "id": "d18-qwerty-fact",
+    "order": 18,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "built to slow you down on purpose. ever been in a relationship like that?\n\n// end of file",
+    "hashtags": ["til", "techfacts", "codinghumor", "programmerlife", "heartbreak", "nerd", "developer", "history", "relatable", "keyboard"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "fact.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat fact.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "QWERTY was designed in the 1870s to slow typists down so typewriter keys wouldn't jam." },
+        { "text": "" },
+        { "kind": "accent", "text": "built to slow you down on purpose. i dated that layout once." }
+      ]
+    }]
+  },
+  {
+    "id": "d19-social-engineering",
+    "order": 19,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "the firewall held. the human didn't.\n\n// end of file",
+    "hashtags": ["cybersecurity", "infosec", "socialengineering", "codinghumor", "heartbreak", "devlife", "relatable", "security", "sadaesthetic", "hacking"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "pentest.log",
+      "lines": [
+        { "kind": "output", "text": "firewall......... PASS" },
+        { "kind": "output", "text": "encryption....... PASS" },
+        { "kind": "output", "text": "2FA.............. PASS" },
+        { "kind": "error", "text": "human layer...... FAILED" },
+        { "text": "" },
+        { "kind": "output", "text": "she said 'i miss you' and i" },
+        { "kind": "output", "text": "disabled every control i built." },
+        { "text": "" },
+        { "kind": "accent", "text": "the exploit was always me." }
+      ]
+    }]
+  },
+  {
+    "id": "d20-ping-prompt",
+    "order": 20,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "who are you still pinging that never responds? 👇\n\n// end of file",
+    "hashtags": ["codinghumor", "heartbreak", "devlife", "relatable", "programmerlife", "sadaesthetic", "sysadmin", "developer", "feelings", "networking"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "ping",
+      "lines": [
+        { "kind": "prompt", "text": "$ ping her" },
+        { "text": "" },
+        { "kind": "output", "text": "Request timed out." },
+        { "kind": "output", "text": "Request timed out." },
+        { "kind": "output", "text": "Request timed out." },
+        { "text": "" },
+        { "kind": "accent", "text": "100% packet loss. still pinging. 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d21-reel-stacktrace3",
+    "order": 21,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "Sunday Stack Trace",
+    "caption": "week 3. the recursion finally hit its base case.\n\ndrop your line number. 🖤",
+    "hashtags": ["python", "codinghumor", "heartbreak", "developer", "sundayvibes", "sadaesthetic", "programmerlife", "relatable", "coding", "mentalhealth"],
+    "reelScript": [
+      "$ python heal.py",
+      "",
+      "recursion depth: 1... 10... 200...",
+      "still thinking about her",
+      "still thinking about her",
+      "",
+      "base case reached.",
+      "return self.",
+      "",
+      "this week: i stopped the loop."
+    ]
+  }
+]

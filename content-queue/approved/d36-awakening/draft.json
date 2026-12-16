@@ -1,0 +1,25 @@
+{
+  "id": "d36-awakening",
+  "order": 24,
+  "day": "Mon",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "i went in to debug the heartbreak. found the whole system was broken.\n\nhey again, friend. been a while since i saw clearly.\n\n// stay awake.",
+  "hashtags": [
+    "cybersecurity",
+    "hacker",
+    "cyberpunk",
+    "infosec",
+    "darkaesthetic",
+    "codinghumor",
+    "dystopia",
+    "privacy",
+    "developer",
+    "awakening"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

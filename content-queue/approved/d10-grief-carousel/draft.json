@@ -1,0 +1,29 @@
+{
+  "id": "d10-grief-carousel",
+  "order": 38,
+  "day": "Wed",
+  "mediaType": "CAROUSEL",
+  "phase": 1,
+  "caption": "the 5 stages, version controlled.\n\nstuck on revert. // end of file",
+  "hashtags": [
+    "git",
+    "codinghumor",
+    "heartbreak",
+    "developer",
+    "programmerlife",
+    "sadaesthetic",
+    "relatable",
+    "coding",
+    "devhumor",
+    "mentalhealth"
+  ],
+  "images": [
+    "slide-1.png",
+    "slide-2.png",
+    "slide-3.png",
+    "slide-4.png",
+    "slide-5.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

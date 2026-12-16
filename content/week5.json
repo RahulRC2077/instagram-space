@@ -1,0 +1,143 @@
+[
+  {
+    "id": "d29-refactor-self",
+    "order": 29,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "ran the refactor i kept postponing. the one on myself.\n\n// end of file",
+    "hashtags": ["codinghumor", "selfcare", "devlife", "heartbreak", "programmerlife", "glowup", "relatable", "developer", "coding", "mentalhealth"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "refactor.sh",
+      "lines": [
+        { "kind": "prompt", "text": "$ git checkout -b me-v2" },
+        { "text": "" },
+        { "kind": "output", "text": "- removed: waiting for her reply" },
+        { "kind": "output", "text": "- removed: 2am what-ifs" },
+        { "kind": "output", "text": "+ added: sleep()" },
+        { "text": "" },
+        { "kind": "accent", "text": "the hardest refactor was me." }
+      ]
+    }]
+  },
+  {
+    "id": "d30-reel-cronjob",
+    "order": 30,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "crontab -l",
+    "caption": "she's a cron job i never disabled. runs at 2am. every night.\n\n// end of file",
+    "hashtags": ["linux", "codinghumor", "heartbreak", "devlife", "sysadmin", "sadhours", "relatable", "programmer", "coding", "feelings"],
+    "reelScript": [
+      "$ crontab -l",
+      "",
+      "# m  h  job",
+      "0  2  *  think_about_her.sh",
+      "",
+      "runs every night at 2am.",
+      "never fails. never skips.",
+      "",
+      "$ crontab -r",
+      "disabling the job...",
+      "we'll see if it holds."
+    ]
+  },
+  {
+    "id": "d31-firewall-carousel",
+    "order": 31,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "new firewall rules. default deny. which one do you need? 👇\n\n// end of file",
+    "hashtags": ["cybersecurity", "codinghumor", "heartbreak", "infosec", "selfcare", "relatable", "devlife", "security", "boundaries", "mentalhealth"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "keyword", "text": "RULE 1" }, { "text": "" }, { "kind": "output", "text": "DENY 2am messages" }, { "kind": "accent", "text": "nothing good compiles then." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "keyword", "text": "RULE 2" }, { "text": "" }, { "kind": "output", "text": "DROP 'u up?' packets" }, { "kind": "accent", "text": "silently. no reply." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "keyword", "text": "RULE 3" }, { "text": "" }, { "kind": "output", "text": "RATE-LIMIT nostalgia" }, { "kind": "accent", "text": "once a week. supervised." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "keyword", "text": "RULE 4" }, { "text": "" }, { "kind": "output", "text": "BLOCK her close friends' list" }, { "kind": "accent", "text": "the side channel hurts too." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "keyword", "text": "RULE 5" }, { "text": "" }, { "kind": "output", "text": "DEFAULT policy: DENY" }, { "kind": "accent", "text": "peace is allow-listed now." }, { "text": "" }, { "kind": "comment", "text": "// end of file" } ] }
+    ]
+  },
+  {
+    "id": "d32-coffeepot-fact",
+    "order": 32,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "the first webcam existed so nobody walked to an empty coffee pot. built from longing, basically.\n\n// end of file",
+    "hashtags": ["til", "techfacts", "codinghumor", "programmerlife", "heartbreak", "nerd", "developer", "history", "relatable", "coffee"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "fact.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat fact.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "the first webcam (Cambridge, 1991) watched a coffee pot so no one walked over to find it empty." },
+        { "text": "" },
+        { "kind": "accent", "text": "the first camera was built to avoid disappointment. relatable." }
+      ]
+    }]
+  },
+  {
+    "id": "d33-incident-response",
+    "order": 33,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "ran the breakup like an incident. contain, eradicate, recover. document the lessons.\n\n// end of file",
+    "hashtags": ["cybersecurity", "incidentresponse", "codinghumor", "heartbreak", "infosec", "devlife", "relatable", "security", "blueteam", "mentalhealth"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "IR-2024.md",
+      "lines": [
+        { "kind": "comment", "text": "# post-incident report" },
+        { "text": "" },
+        { "kind": "output", "text": "DETECT...... she pulled away" },
+        { "kind": "output", "text": "CONTAIN..... stopped texting" },
+        { "kind": "output", "text": "ERADICATE... muted, archived" },
+        { "kind": "output", "text": "RECOVER..... slowly. messy." },
+        { "text": "" },
+        { "kind": "accent", "text": "LESSON: log the red flags sooner." }
+      ]
+    }]
+  },
+  {
+    "id": "d34-git-blame",
+    "order": 34,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "git blame says it was me. half the time it is. who's your last commit? 👇\n\n// end of file",
+    "hashtags": ["git", "codinghumor", "heartbreak", "devlife", "relatable", "programmerlife", "sadaesthetic", "developer", "coding", "feelings"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "git blame us.md",
+      "lines": [
+        { "kind": "prompt", "text": "$ git blame us.md" },
+        { "text": "" },
+        { "kind": "output", "text": "a1f3 (me)  pushed too hard" },
+        { "kind": "output", "text": "7d2e (her) stopped reviewing" },
+        { "kind": "output", "text": "c88b (me)  never opened the PR" },
+        { "text": "" },
+        { "kind": "accent", "text": "who's your last commit? 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d35-reel-stacktrace5",
+    "order": 35,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "Sunday Stack Trace",
+    "caption": "week 5. first clean run in a while.\n\ndrop your line number. 🖤",
+    "hashtags": ["python", "codinghumor", "heartbreak", "developer", "sundayvibes", "sadaesthetic", "programmerlife", "relatable", "coding", "mentalhealth"],
+    "reelScript": [
+      "$ python me.py",
+      "",
+      "running diagnostics...",
+      "heart.......... OK",
+      "sleep.......... OK",
+      "her_thoughts... 2 warnings",
+      "",
+      "process finished with exit code 0",
+      "",
+      "first clean run in a while."
+    ]
+  }
+]

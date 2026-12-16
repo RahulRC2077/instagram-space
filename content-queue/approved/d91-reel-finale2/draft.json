@@ -1,0 +1,26 @@
+{
+  "id": "d91-reel-finale2",
+  "order": 101,
+  "day": "Sun",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "still awake. finally okay. thanks for reading at the hours nobody else does. see you tomorrow, friend.\n\n// stay awake. stay human.",
+  "hashtags": [
+    "cyberpunk",
+    "hacker",
+    "cybersecurity",
+    "sundayvibes",
+    "darkaesthetic",
+    "healing",
+    "infosec",
+    "mentalhealth",
+    "developer",
+    "humanity"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 11.2
+}

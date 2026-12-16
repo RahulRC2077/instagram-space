@@ -1,0 +1,146 @@
+[
+  {
+    "id": "d22-legacy-code",
+    "order": 22,
+    "day": "Mon",
+    "mediaType": "IMAGE",
+    "caption": "nobody maintains it. everybody's scared to delete it.\n\n// end of file",
+    "hashtags": ["codinghumor", "heartbreak", "devlife", "programmerlife", "sadaesthetic", "relatable", "developer", "coding", "legacycode", "feelings"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "feelings.legacy",
+      "lines": [
+        { "kind": "comment", "text": "// TODO: refactor, 2 years ago" },
+        { "kind": "comment", "text": "// FIXME: don't touch this" },
+        { "kind": "comment", "text": "// nobody knows why it works" },
+        { "text": "" },
+        { "kind": "keyword", "text": "function feelingsForHer() {" },
+        { "kind": "output", "text": "  return true; // still" },
+        { "kind": "keyword", "text": "}" },
+        { "text": "" },
+        { "kind": "accent", "text": "too scared to delete it." }
+      ]
+    }]
+  },
+  {
+    "id": "d23-reel-impostor",
+    "order": 23,
+    "day": "Tue",
+    "mediaType": "REEL",
+    "reelTitle": "impostor.log",
+    "caption": "everyone's just reading the docs at 2am and hoping. you're not behind. 🖤",
+    "hashtags": ["codinghumor", "impostorsyndrome", "devlife", "programmer", "heartbreak", "relatable", "mentalhealth", "coding", "softwaredeveloper", "techtwitter"],
+    "reelScript": [
+      "$ sudo ./am_i_good_enough",
+      "",
+      "checking credentials...",
+      "comparing to everyone online...",
+      "",
+      "RESULT: you're a fraud (unverified)",
+      "",
+      "truth: they're all googling",
+      "the same error you are.",
+      "",
+      "you're not behind. keep shipping."
+    ]
+  },
+  {
+    "id": "d24-http-methods-carousel",
+    "order": 24,
+    "day": "Wed",
+    "mediaType": "CAROUSEL",
+    "caption": "we only ever used two of these. // end of file",
+    "hashtags": ["webdev", "http", "codinghumor", "heartbreak", "developer", "programming", "sadaesthetic", "relatable", "backend", "feelings"],
+    "cards": [
+      { "size": [1080, 1080], "title": "// 1/5", "lines": [ { "kind": "keyword", "text": "GET" }, { "text": "" }, { "kind": "accent", "text": "i only ever took." }, { "kind": "accent", "text": "attention. reassurance." } ] },
+      { "size": [1080, 1080], "title": "// 2/5", "lines": [ { "kind": "keyword", "text": "POST" }, { "text": "" }, { "kind": "accent", "text": "she gave. constantly." }, { "kind": "accent", "text": "created something new." } ] },
+      { "size": [1080, 1080], "title": "// 3/5", "lines": [ { "kind": "keyword", "text": "PUT" }, { "text": "" }, { "kind": "accent", "text": "tried to replace myself" }, { "kind": "accent", "text": "with a better version." } ] },
+      { "size": [1080, 1080], "title": "// 4/5", "lines": [ { "kind": "keyword", "text": "PATCH" }, { "text": "" }, { "kind": "accent", "text": "small apologies." }, { "kind": "accent", "text": "never the whole fix." } ] },
+      { "size": [1080, 1080], "title": "// 5/5", "lines": [ { "kind": "keyword", "text": "DELETE" }, { "text": "" }, { "kind": "accent", "text": "she sent the last one." }, { "text": "" }, { "kind": "comment", "text": "// end of file" } ] }
+    ]
+  },
+  {
+    "id": "d25-at-symbol-fact",
+    "order": 25,
+    "day": "Thu",
+    "mediaType": "IMAGE",
+    "caption": "the @ meant 'at' for 500 years before it meant 'find me here.'\n\n// end of file",
+    "hashtags": ["til", "techfacts", "codinghumor", "programmerlife", "heartbreak", "nerd", "developer", "history", "relatable", "email"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "fact.txt",
+      "lines": [
+        { "kind": "prompt", "text": "$ cat fact.txt" },
+        { "text": "" },
+        { "kind": "output", "text": "the first networked email was sent in 1971. the @ picked 'you' out of everywhere." },
+        { "text": "" },
+        { "kind": "accent", "text": "one symbol to say 'reach me here.' she stopped using mine." }
+      ]
+    }]
+  },
+  {
+    "id": "d26-password-reset",
+    "order": 26,
+    "day": "Fri",
+    "mediaType": "IMAGE",
+    "caption": "new password. can't contain any part of the old one. that's the rule. that's the healing.\n\n// end of file",
+    "hashtags": ["cybersecurity", "codinghumor", "heartbreak", "infosec", "devlife", "relatable", "security", "programmer", "sadaesthetic", "selfcare"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "reset.sh",
+      "lines": [
+        { "kind": "prompt", "text": "$ passwd me" },
+        { "text": "" },
+        { "kind": "error", "text": "BAD: new password contains" },
+        { "kind": "error", "text": "part of the old one ('her')" },
+        { "text": "" },
+        { "kind": "output", "text": "retry without her..." },
+        { "kind": "output", "text": "password updated." },
+        { "text": "" },
+        { "kind": "accent", "text": "that rule was the healing." }
+      ]
+    }]
+  },
+  {
+    "id": "d27-status-prompt",
+    "order": 27,
+    "day": "Sat",
+    "mediaType": "IMAGE",
+    "caption": "what's one process you finally killed this month? 👇\n\n// end of file",
+    "hashtags": ["codinghumor", "heartbreak", "devlife", "relatable", "programmerlife", "sadaesthetic", "sysadmin", "developer", "feelings", "selfcare"],
+    "cards": [{
+      "size": [1080, 1080],
+      "title": "htop",
+      "lines": [
+        { "kind": "prompt", "text": "$ kill -9 $(pgrep overthinking)" },
+        { "text": "" },
+        { "kind": "output", "text": "process 2847 terminated." },
+        { "kind": "output", "text": "memory freed: a lot." },
+        { "text": "" },
+        { "kind": "accent", "text": "what did you finally kill? 👇" }
+      ]
+    }]
+  },
+  {
+    "id": "d28-reel-finale",
+    "order": 28,
+    "day": "Sun",
+    "mediaType": "REEL",
+    "reelTitle": "release-notes.md",
+    "caption": "month 1, shipped. v1.0.0 — now with 40% less 2am.\n\nstick around for v2. 🖤",
+    "hashtags": ["codinghumor", "heartbreak", "developer", "sundayvibes", "sadaesthetic", "programmerlife", "relatable", "coding", "mentalhealth", "glowup"],
+    "reelScript": [
+      "# release notes v1.0.0",
+      "",
+      "+ learned to free() her",
+      "+ enabled zero trust",
+      "+ killed the overthinking process",
+      "- removed 2am texts",
+      "",
+      "known issues: still miss her",
+      "sometimes",
+      "",
+      "but we shipped. onto v2."
+    ]
+  }
+]

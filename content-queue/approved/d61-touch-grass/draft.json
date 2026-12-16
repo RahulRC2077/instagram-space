@@ -1,0 +1,25 @@
+{
+  "id": "d61-touch-grass",
+  "order": 60,
+  "day": "Fri",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "'touch grass' is a security control. offline is the one network they can't packet-sniff.\n\n// trust no one. verify everything.",
+  "hashtags": [
+    "digitalwellbeing",
+    "cyberpunk",
+    "cybersecurity",
+    "infosec",
+    "mindfulness",
+    "privacy",
+    "mentalhealth",
+    "awareness",
+    "developer",
+    "dystopia"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

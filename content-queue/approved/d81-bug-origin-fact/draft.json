@@ -1,0 +1,25 @@
+{
+  "id": "d81-bug-origin-fact",
+  "order": 89,
+  "day": "Thu",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "'hacker' started as a compliment at MIT for someone clever with machines. we took the word back once. we can again.\n\n// stay awake.",
+  "hashtags": [
+    "hacker",
+    "techfacts",
+    "cybersecurity",
+    "cyberpunk",
+    "history",
+    "infosec",
+    "mit",
+    "developer",
+    "tech",
+    "curiosity"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

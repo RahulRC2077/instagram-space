@@ -1,0 +1,26 @@
+{
+  "id": "d51-reel-takeroot",
+  "order": 45,
+  "day": "Tue",
+  "mediaType": "REEL",
+  "phase": 1,
+  "caption": "you've been running as a guest on your own life. here's how you take root back. save this.\n\n// stay awake.",
+  "hashtags": [
+    "cybersecurity",
+    "privacy",
+    "infosec",
+    "cyberpunk",
+    "hacker",
+    "digitalprivacy",
+    "awareness",
+    "security",
+    "tips",
+    "dystopia"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "video": "reel.mp4",
+  "status": "draft",
+  "durationSec": 12.5
+}

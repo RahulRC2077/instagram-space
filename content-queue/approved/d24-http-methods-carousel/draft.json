@@ -1,0 +1,29 @@
+{
+  "id": "d24-http-methods-carousel",
+  "order": 73,
+  "day": "Wed",
+  "mediaType": "CAROUSEL",
+  "phase": 1,
+  "caption": "we only ever used two of these. // end of file",
+  "hashtags": [
+    "webdev",
+    "http",
+    "codinghumor",
+    "heartbreak",
+    "developer",
+    "programming",
+    "sadaesthetic",
+    "relatable",
+    "backend",
+    "feelings"
+  ],
+  "images": [
+    "slide-1.png",
+    "slide-2.png",
+    "slide-3.png",
+    "slide-4.png",
+    "slide-5.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

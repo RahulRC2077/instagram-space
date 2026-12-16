@@ -1,0 +1,25 @@
+{
+  "id": "d90-greenstatus-prompt",
+  "order": 100,
+  "day": "Sat",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "run a status check. what's green for you right now? even one thing counts. 👇\n\n// stay awake.",
+  "hashtags": [
+    "cyberpunk",
+    "mentalhealth",
+    "developer",
+    "cybersecurity",
+    "selfcare",
+    "infosec",
+    "digitalwellbeing",
+    "community",
+    "hacker",
+    "healing"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

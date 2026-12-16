@@ -1,0 +1,25 @@
+{
+  "id": "d48-2am-app-prompt",
+  "order": 41,
+  "day": "Sat",
+  "mediaType": "IMAGE",
+  "phase": 1,
+  "caption": "which app owns your 2am? be honest. then revoke it. 👇\n\n// we are not the masks.",
+  "hashtags": [
+    "digitalwellbeing",
+    "privacy",
+    "cybersecurity",
+    "cyberpunk",
+    "infosec",
+    "awareness",
+    "dystopia",
+    "mentalhealth",
+    "tech",
+    "hacker"
+  ],
+  "images": [
+    "card.png"
+  ],
+  "video": null,
+  "status": "draft"
+}

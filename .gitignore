@@ -1,0 +1,20 @@
+# secrets — NEVER commit
+.env.local
+.env
+
+# deps (CI needs none for posting; render deps installed locally only)
+node_modules/
+
+# logs / local scheduler state
+*.log
+scheduler.log
+content-queue/.schedule-state.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+
+# working scratch
+content-queue/drafts/
+assets/avatars/
