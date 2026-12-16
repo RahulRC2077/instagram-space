@@ -21,5 +21,10 @@
     "card.png"
   ],
   "video": null,
-  "status": "draft"
+  "status": "posted",
+  "postedAt": "2026-12-16T13:37:11.999Z",
+  "result": {
+    "mediaId": "18123024778785454",
+    "containerId": "18131131999767544"
+  }
 }
