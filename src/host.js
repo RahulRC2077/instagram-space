@@ -2,7 +2,7 @@
 // so a locally rendered PNG/MP4 must be uploaded somewhere reachable first.
 import fs from 'node:fs';
 import path from 'node:path';
-import { config } from './config.js';
+import { config, ROOT } from './config.js';
 
 const UA = 'git.commit.to.heal-bot/1.0 (+https://instagram.com)';
 
@@ -48,12 +48,14 @@ async function uploadToTmpfiles(filePath) {
   return url.replace('://tmpfiles.org/', '://tmpfiles.org/dl/');
 }
 
-// --- github raw: durable; assumes the file is committed to a PUBLIC repo. --
+// --- github raw: durable; serves the file committed to a PUBLIC repo at its
+//     real repo-relative path. No IP blocks, correct content-type. -----------
 function githubRawUrl(filePath) {
   if (!config.githubRawBase) {
     throw new Error('MEDIA_HOST=github requires GITHUB_RAW_BASE in .env.local');
   }
-  return `${config.githubRawBase.replace(/\/$/, '')}/${path.basename(filePath)}`;
+  const rel = path.relative(ROOT, filePath).split(path.sep).map(encodeURIComponent).join('/');
+  return `${config.githubRawBase.replace(/\/$/, '')}/${rel}`;
 }
 
 /** Return a public https url for a local media file. */
