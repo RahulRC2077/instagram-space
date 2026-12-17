@@ -21,6 +21,11 @@
     "cover.png"
   ],
   "video": "reel.mp4",
-  "status": "draft",
-  "durationSec": 13.3
+  "status": "posted",
+  "durationSec": 13.3,
+  "postedAt": "2026-12-17T07:46:41.800Z",
+  "result": {
+    "mediaId": "18064223105802399",
+    "containerId": "18131361097767544"
+  }
 }
